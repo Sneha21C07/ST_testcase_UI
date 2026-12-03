@@ -4,20 +4,33 @@ on:
   workflow_dispatch:
     inputs:
       file1_url:
-        description: "J1 Mobile PLP requirements catalog URL (.md)"
-        required: true
+        description: "J1 Mobile PLP requirements catalog URL (.md). Leave blank to use the copy in the repo."
+        required: false
         type: string
       file2_url:
-        description: "UI test-data token registry URL (.csv)"
-        required: true
+        description: "UI test-data token registry URL (.csv). Leave blank to use the copy in the repo."
+        required: false
         type: string
       file3_url:
-        description: "UI reference data workbook URL (.xlsx; include Orchestra Config and Data sheets)"
-        required: true
+        description: "UI reference data workbook URL (.xlsx; include Orchestra Config and Data sheets). Leave blank to use the copy in the repo."
+        required: false
         type: string
+      run_orchestra:
+        description: "Also run OrchestraAgent (Siebel capture, Figma extraction, visual comparison)"
+        required: false
+        type: boolean
+        default: true
+  repository_dispatch:
+    types: [generate-test-cases]
 
+# Needed so the workflow can commit its outputs back to the repo.
 permissions:
-  contents: read
+  contents: write
+
+# One run at a time, so two runs never push over each other.
+concurrency:
+  group: generate-test-cases
+  cancel-in-progress: false
 
 jobs:
   testcase-generation:
@@ -29,10 +42,19 @@ jobs:
     env:
       UI_ROOT: UI_testcases_generation/UI_testcases_generation
       ORCHESTRA_ROOT: OrchestraAgent_FigmaSiebel/OrchestraAgent
+      # Works for both triggers: manual inputs first, then the app's dispatch payload.
+      FILE1_URL: ${{ inputs.file1_url || github.event.client_payload.file1_url || vars.FILE1_URL }}
+      FILE2_URL: ${{ inputs.file2_url || github.event.client_payload.file2_url || vars.FILE2_URL }}
+      FILE3_URL: ${{ inputs.file3_url || github.event.client_payload.file3_url || vars.FILE3_URL }}
+      RUN_ORCHESTRA: ${{ github.event_name == 'repository_dispatch' && (github.event.client_payload.run_orchestra || 'false') || inputs.run_orchestra }}
+      REQUIREMENT_ID: ${{ github.event.client_payload.requirement_id || 'manual' }}
+      RESULTS_DIR: results/generate-test-cases/${{ github.run_id }}
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -41,31 +63,33 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          python -m pip install \
+          python -m pip install openpyxl \
             -r "$ORCHESTRA_ROOT/siebel agent/requirements.txt" \
             -r "$ORCHESTRA_ROOT/figma-extraction-standalone/requirements.txt"
-          python -m playwright install --with-deps chromium chrome
+          if [ "$RUN_ORCHESTRA" = "true" ]; then
+            python -m playwright install --with-deps chromium chrome
+          fi
 
       - name: Download UI Agent Input Files
-        env:
-          FILE1_URL: ${{ inputs.file1_url }}
-          FILE2_URL: ${{ inputs.file2_url }}
-          FILE3_URL: ${{ inputs.file3_url }}
         run: |
           mkdir -p inputs
-          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE1_URL" -o inputs/requirements.md
-          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE2_URL" -o inputs/test_data_tokens.csv
-          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE3_URL" -o inputs/data.xlsx
+          fetch() {
+            curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 \
+              --proto '=https' --proto-redir '=https' "$1" -o "$2"
+          }
+          if [ -n "$FILE1_URL" ]; then fetch "$FILE1_URL" inputs/requirements.md; else echo "File 1: using the repo copy"; fi
+          if [ -n "$FILE2_URL" ]; then fetch "$FILE2_URL" inputs/test_data_tokens.csv; else echo "File 2: using the repo copy"; fi
+          if [ -n "$FILE3_URL" ]; then fetch "$FILE3_URL" inputs/data.xlsx; else echo "File 3: using the repo copy"; fi
 
       - name: Route Inputs to UI Testcases Generation Agent
         run: |
           mkdir -p "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator" "$UI_ROOT/expected_outcome"
-          cp inputs/requirements.md "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator/mobile_plp_flow_from_figma.md"
-          cp inputs/test_data_tokens.csv "$UI_ROOT/test_data_tokens_template.csv"
-          cp inputs/data.xlsx "$UI_ROOT/expected_outcome/TOM_Data_globalized.xlsx"
-          python - <<'PY'
+          [ -f inputs/requirements.md ] && cp inputs/requirements.md "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator/mobile_plp_flow_from_figma.md"
+          [ -f inputs/test_data_tokens.csv ] && cp inputs/test_data_tokens.csv "$UI_ROOT/test_data_tokens_template.csv"
+          if [ -f inputs/data.xlsx ]; then
+            cp inputs/data.xlsx "$UI_ROOT/expected_outcome/TOM_Data_globalized.xlsx"
+            python - <<'PY'
           import openpyxl
-
           workbook = openpyxl.load_workbook("inputs/data.xlsx", read_only=True)
           required = {"Common_Parameters", "TOM_Data", "Missing_Data", "TOM_Readiness", "Config", "Data"}
           missing = required.difference(workbook.sheetnames)
@@ -73,6 +97,9 @@ jobs:
           if missing:
               raise SystemExit(f"Input file 3 is missing required sheets: {', '.join(sorted(missing))}")
           PY
+          fi
+          test -s "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator/mobile_plp_flow_from_figma.md"
+          test -s "$UI_ROOT/test_data_tokens_template.csv"
 
       - name: Execute UI Testcases Generation Agent
         working-directory: UI_testcases_generation/UI_testcases_generation
@@ -80,36 +107,23 @@ jobs:
           python scripts/generate_j1_mplp_suite.py
           test -s Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx
 
-      - name: Pass testcases_all to OrchestraAgent
+      - name: Collect generated test cases
         run: |
-          cp "$UI_ROOT/Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx" "$ORCHESTRA_ROOT/testcases.xlsx"
-          cp inputs/data.xlsx "$ORCHESTRA_ROOT/data.xlsx"
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          import openpyxl
+          mkdir -p artifacts "$RESULTS_DIR"
+          OUT="$UI_ROOT/Output/Agent_2_uiux-test-case-generator"
+          cp "$OUT/testcases_all.xlsx" artifacts/testcases_all.xlsx
+          for f in generated_mobile_plp_test_cases_from_requirements.csv traceability_matrix.csv coverage_report.md testcases_all.xlsx generated_mobile_plp_TOM_Data.xlsx; do
+            [ -f "$OUT/$f" ] && cp "$OUT/$f" "$RESULTS_DIR/$f"
+          done
+          cat > "$RESULTS_DIR/summary.md" <<EOF
+          # Generate Test Cases run ${GITHUB_RUN_ID}
 
-          path = Path(os.environ["ORCHESTRA_ROOT"]) / "data.xlsx"
-          workbook = openpyxl.load_workbook(path)
-          sheet = workbook["Config"]
-          settings = {
-            "testcase_id_column": "TOM_NUM",
-            "testcase_steps_column": "Order_Steps",
-            "browser_channel": "chromium",
-            "fallback_browser_channel": "chrome",
-            "headless": True,
-          }
-          for row in sheet.iter_rows(min_row=2):
-            key = str(row[0].value or "").strip()
-            if key in settings:
-              row[1].value = settings.pop(key)
-          for key, value in settings.items():
-            sheet.append([key, value])
-          workbook.save(path)
-          workbook.close()
-          PY
-          mkdir -p artifacts
-          cp "$UI_ROOT/Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx" artifacts/testcases_all.xlsx
+          - Trigger: ${GITHUB_EVENT_NAME}
+          - Requirement: ${REQUIREMENT_ID}
+          - Commit: ${GITHUB_SHA}
+          - Finished: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+          - OrchestraAgent run: ${RUN_ORCHESTRA}
+          EOF
 
       - name: Upload Generated Test Cases
         uses: actions/upload-artifact@v4
@@ -119,15 +133,66 @@ jobs:
           if-no-files-found: error
           retention-days: 1
 
+      # Commit the generated test cases straight away, so they reach the repo
+      # (and the app) even if the OrchestraAgent stages below fail.
+      - name: Commit generated test cases
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git add "$UI_ROOT/Output/Agent_2_uiux-test-case-generator" "$RESULTS_DIR"
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Generated test cases for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "Could not push the generated test cases" >&2
+          exit 1
+
+      - name: Pass testcases_all to OrchestraAgent
+        if: env.RUN_ORCHESTRA == 'true'
+        run: |
+          cp "$UI_ROOT/Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx" "$ORCHESTRA_ROOT/testcases.xlsx"
+          [ -f inputs/data.xlsx ] && cp inputs/data.xlsx "$ORCHESTRA_ROOT/data.xlsx"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import openpyxl
+          path = Path(os.environ["ORCHESTRA_ROOT"]) / "data.xlsx"
+          workbook = openpyxl.load_workbook(path)
+          sheet = workbook["Config"]
+          settings = {
+              "testcase_id_column": "TOM_NUM",
+              "testcase_steps_column": "Order_Steps",
+              "browser_channel": "chromium",
+              "fallback_browser_channel": "chrome",
+              "headless": True,
+          }
+          for row in sheet.iter_rows(min_row=2):
+              key = str(row[0].value or "").strip()
+              if key in settings:
+                  row[1].value = settings.pop(key)
+          for key, value in settings.items():
+              sheet.append([key, value])
+          workbook.save(path)
+          workbook.close()
+          PY
+
       - name: Execute OrchestraAgent - Siebel Capture
+        if: env.RUN_ORCHESTRA == 'true'
         working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
         env:
           SIEBEL_URL: ${{ secrets.SIEBEL_URL }}
           SIEBEL_USERNAME: ${{ secrets.SIEBEL_USERNAME }}
+          SIEBEL_USER: ${{ secrets.SIEBEL_USERNAME }}
           SIEBEL_PASSWORD: ${{ secrets.SIEBEL_PASSWORD }}
         run: xvfb-run -a python orchestrator.py --stage 1 --no-prompt
 
       - name: Execute OrchestraAgent - Figma Extraction
+        if: env.RUN_ORCHESTRA == 'true'
         working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
         env:
           FIGMA_API_TOKEN: ${{ secrets.FIGMA_API_TOKEN }}
@@ -135,16 +200,17 @@ jobs:
         run: python orchestrator.py --stage 2 --no-prompt
 
       - name: Execute OrchestraAgent - Visual Comparison
+        if: env.RUN_ORCHESTRA == 'true'
         working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
         run: python orchestrator.py --stage 3 --auto-confirm --no-prompt
 
       - name: Verify Output
+        if: env.RUN_ORCHESTRA == 'true'
         run: |
           test -s "$ORCHESTRA_ROOT/testcases.xlsx"
           cp "$ORCHESTRA_ROOT/testcases.xlsx" artifacts/3_testcases.xlsx
           python - <<'PY'
           import openpyxl
-
           workbook = openpyxl.load_workbook("artifacts/3_testcases.xlsx", read_only=True)
           if workbook.active.max_row < 2:
               raise SystemExit("The output workbook contains no test cases")
@@ -152,9 +218,40 @@ jobs:
           PY
 
       - name: Upload Excel Artifact
+        if: env.RUN_ORCHESTRA == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: orchestra-testcases
           path: artifacts/3_testcases.xlsx
           if-no-files-found: error
           retention-days: 1
+
+      # Commits the comparison results (report.md, comparison.xlsx and the
+      # updated workbook). Screenshots are not committed, as they can hold live
+      # customer data. Runs even if a stage failed, so partial results are kept.
+      - name: Commit OrchestraAgent results
+        if: always() && env.RUN_ORCHESTRA == 'true'
+        run: |
+          mkdir -p "$RESULTS_DIR/orchestra"
+          [ -f artifacts/3_testcases.xlsx ] && cp artifacts/3_testcases.xlsx "$RESULTS_DIR/orchestra/3_testcases.xlsx"
+          if [ -d "$ORCHESTRA_ROOT/reports" ]; then
+            ( cd "$ORCHESTRA_ROOT/reports" && find . -type f \( -name 'report.md' -o -name 'comparison.xlsx' \) ) | while read -r f; do
+              mkdir -p "$RESULTS_DIR/orchestra/$(dirname "$f")"
+              cp "$ORCHESTRA_ROOT/reports/$f" "$RESULTS_DIR/orchestra/$f"
+            done
+          fi
+          echo "- OrchestraAgent job status: ${{ job.status }}" >> "$RESULTS_DIR/summary.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git add "$RESULTS_DIR"
+          if git diff --cached --quiet; then
+            echo "No results to commit"
+            exit 0
+          fi
+          git commit -m "OrchestraAgent results for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "Could not push the OrchestraAgent results" >&2
+          exit 1
