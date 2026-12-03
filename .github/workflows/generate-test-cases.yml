@@ -125,6 +125,36 @@ jobs:
           - OrchestraAgent run: ${RUN_ORCHESTRA}
           EOF
 
+      # The app can only read text files from the repo, so export the workbook
+      # sheets it needs (UI alignment test cases and test data) as CSV.
+      - name: Export workbooks to CSV for the app
+        run: |
+          python - <<'PY'
+          import csv, os
+          from pathlib import Path
+          import openpyxl
+          out = Path(os.environ["RESULTS_DIR"])
+          src = Path(os.environ["UI_ROOT"]) / "Output" / "Agent_2_uiux-test-case-generator"
+          def export(book, sheet, name):
+              path = src / book
+              if not path.exists():
+                  print(f"Skipped {book}: not found")
+                  return
+              wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+              ws = wb[sheet] if sheet in wb.sheetnames else wb.active
+              with open(out / name, "w", newline="", encoding="utf-8") as f:
+                  w = csv.writer(f)
+                  for row in ws.iter_rows(values_only=True):
+                      if row and any(v is not None for v in row):
+                          w.writerow(["" if v is None else v for v in row])
+              wb.close()
+              print(f"Wrote {name}")
+          export("testcases_all.xlsx", "generated_mobile_plp_test_cases", "ui_alignment_test_cases.csv")
+          export("generated_mobile_plp_TOM_Data.xlsx", "TOM_Data", "tom_data.csv")
+          export("generated_mobile_plp_TOM_Data.xlsx", "TOM_Readiness", "tom_readiness.csv")
+          export("generated_mobile_plp_TOM_Data.xlsx", "Missing_Data", "missing_data.csv")
+          PY
+
       - name: Upload Generated Test Cases
         uses: actions/upload-artifact@v4
         with:
