@@ -1,0 +1,770 @@
+{
+  "figmaUrl": "https://www.figma.com/design/mWLUasFpINqWzMkDhNcnL8/VF-strategic-sales---fulfilment-%7C-v1?node-id=4392-699602&t=MHCJF4ik0rvXkESV-1",
+  "fileKey": "mWLUasFpINqWzMkDhNcnL8",
+  "requestedNodeCount": 18,
+  "returnedNodeCount": 18,
+  "missingNodeIds": [],
+  "nodes": [
+    {
+      "id": "I5127:651140;495:207706",
+      "name": "Customer details",
+      "type": "INSTANCE",
+      "characters": null,
+      "size": {
+        "width": 429.0,
+        "height": 117.0
+      },
+      "position": {
+        "x": 9541.0,
+        "y": 2257.0
+      },
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": "8897:354148",
+      "componentProperties": {
+        "State": {
+          "value": "Expanded",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Appearance": {
+          "value": "New customer",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "padding": {},
+      "layoutMode": "VERTICAL",
+      "font": {}
+    },
+    {
+      "id": "I5127:651140;495:207706;5616:44586",
+      "name": "Customer details fields",
+      "type": "INSTANCE",
+      "characters": null,
+      "size": {
+        "width": 397.0,
+        "height": 40.0
+      },
+      "position": {
+        "x": 9557.0,
+        "y": 2317.0
+      },
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": "8897:354143",
+      "componentProperties": {
+        "Appearance": {
+          "value": "New customer",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "padding": {},
+      "layoutMode": "VERTICAL",
+      "font": {}
+    },
+    {
+      "id": "I5127:651140;495:207706;5616:44586;5616:33465;3943:179590;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Name",
+      "size": {
+        "width": 39.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9557.0,
+        "y": 2317.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:97407",
+      "name": "Address searched for",
+      "type": "FRAME",
+      "characters": null,
+      "size": {
+        "width": 488.0,
+        "height": 24.0
+      },
+      "position": {
+        "x": 8672.0,
+        "y": 2441.0
+      },
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": "HORIZONTAL",
+      "font": {}
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:97409;3895:64449",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Search address",
+      "size": {
+        "width": 99.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9045.5,
+        "y": 2445.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.14509804546833038,
+            "g": 0.1411764770746231,
+            "b": 0.20392157137393951,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:9fe49a742b8cb38891c127f5e5862fdb9ed995a1/13834:18"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "5127:639549",
+      "name": "Add new service",
+      "type": "TEXT",
+      "characters": "Add new service",
+      "size": {
+        "width": 873.0,
+        "height": 36.0
+      },
+      "position": {
+        "x": 8652.0,
+        "y": 2257.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/6665:1341"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 30.0,
+        "fontWeight": 400,
+        "lineHeightPx": 36.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12740:88603;3943:206521",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "NBN - Available",
+      "size": {
+        "width": 98.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9127.3330078125,
+        "y": 2519.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76930;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Preferred wholesaler",
+      "size": {
+        "width": 139.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9103.3330078125,
+        "y": 2673.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76931;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Internet location ID",
+      "size": {
+        "width": 127.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9103.3330078125,
+        "y": 2673.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76932;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Service class",
+      "size": {
+        "width": 89.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9103.3330078125,
+        "y": 2697.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76933;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Technology type",
+      "size": {
+        "width": 111.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9103.3330078125,
+        "y": 2721.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76935;3943:179408",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Max attainable speed",
+      "size": {
+        "width": 141.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9103.3330078125,
+        "y": 2785.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 700,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76946;3943:179436",
+      "name": "Content",
+      "type": "TEXT",
+      "characters": "300 Mbps",
+      "size": {
+        "width": 62.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9260.3330078125,
+        "y": 2785.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;12893:12424;5909:76947;3943:179436",
+      "name": "Content",
+      "type": "TEXT",
+      "characters": "Available",
+      "size": {
+        "width": 57.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9260.3330078125,
+        "y": 2809.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96608;13272:24316;3943:206527",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "Vision - Not available",
+      "size": {
+        "width": 132.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 9261.3330078125,
+        "y": 2519.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96816;12740:90074;3943:206521",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "4G - Available",
+      "size": {
+        "width": 87.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 8696.0,
+        "y": 2519.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96816;12740:90075;3943:206524",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "5G - Outdoor only",
+      "size": {
+        "width": 112.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 8819.0,
+        "y": 2519.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    },
+    {
+      "id": "I5127:639551;2528:359024;12740:96816;12740:90076;3943:206527",
+      "name": "Label",
+      "type": "TEXT",
+      "characters": "5G NSA - Not available",
+      "size": {
+        "width": 145.0,
+        "height": 16.0
+      },
+      "position": {
+        "x": 8967.0,
+        "y": 2519.0
+      },
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.0,
+            "g": 0.13333334028720856,
+            "b": 0.2666666805744171,
+            "a": 1.0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0fabcac75e23a6c5470c78f1fec03331dcfe6758/13834:35"
+            }
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1.0,
+      "cornerRadius": null,
+      "componentId": null,
+      "componentProperties": null,
+      "padding": {},
+      "layoutMode": null,
+      "font": {
+        "fontFamily": "Arial",
+        "fontSize": 14.0,
+        "fontWeight": 400,
+        "lineHeightPx": 16.0
+      }
+    }
+  ]
+}

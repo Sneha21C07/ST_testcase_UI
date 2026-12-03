@@ -1,0 +1,7135 @@
+{
+  "pageTitle": "Siebel",
+  "url": "https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/app/care/enu?SWECmd=GotoView&SWEView=VHA+SSJ+New+Customer+View&SWERF=1&SWEHo=&SWEBU=1&SWEApplet0=VHA+SSJ+Account+Entry+Applet&SWERowId0=VRId-0",
+  "navigationStatus": "navigated",
+  "screen": {
+    "width": 1906,
+    "height": 1000
+  },
+  "heading": "",
+  "visibleText": "File\nEdit\nView\nNavigate\nQuery\nTools\nHelp\nSite Map\nTasks\niHelp\nQuick Links\nAll Orders this Week\n*No Orders\nAdded and Removed Offers\nAll Sales Orders\nAll Orders Today\nOpen Sales Orders\nOrders with Credit Assignment Crediting Errors\nOrders with Credit Assignment System Errors\nSWLS\nHome\nCustomer Overview\nCases\nConnection\nChannel Validation\nService Request\nCustomer Accounts\nAssets\nCVP Operations\nSales\\Decline Information\nActivities\nSales Calculator\nActivities - Finance\nAssets\nBilling Adjustments\nBulk Processing\nIMEI List\nHandset Matrix\nLogistics Matrix\nOffer Matrix\nSales Order\nMulti-Site Quotes\nDashboard\nDisputes\nCorporate Account Export\nOrders\nProduct Matrix\nQuarantine\nRecharge Card\nResource Management\nProspects\nQuotes\nTrouble Tickets\nData Administration\nPrice Matrix\nAgreements\nMPP Compliance Admin Screen\nRewards Offer Matrix\nUNISIM Blacklist IDs\nBilling Accounts\nCommercial Offers\nNetwork Settings\nCustomer Directory\nCustomer 360\u00c2\u00b0 View\nSMS Matrix\nOrder SMS Status Dashboard\nFixed Order Dashboard\nRing and Collect Dashboard\nSales calculator\nSearch all quotes\nCoverage check\nAddress lookup\nManual address lookup\nRetrieve NBN Business Plan only\nExit\nNext\nSmart Agent",
+  "controls": [
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "File",
+      "x": 146,
+      "y": 20,
+      "width": 33,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Edit",
+      "x": 179,
+      "y": 20,
+      "width": 34,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "View",
+      "x": 213,
+      "y": 20,
+      "width": 40,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Navigate",
+      "x": 253,
+      "y": 20,
+      "width": 65,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Query",
+      "x": 318,
+      "y": 20,
+      "width": 48,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Tools",
+      "x": 366,
+      "y": 20,
+      "width": 43,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Help",
+      "x": 409,
+      "y": 20,
+      "width": 39,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Site Map",
+      "x": 448,
+      "y": 20,
+      "width": 65,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Tasks",
+      "x": 513,
+      "y": 20,
+      "width": 46,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "iHelp",
+      "x": 559,
+      "y": 20,
+      "width": 42,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Quick Links",
+      "x": 601,
+      "y": 20,
+      "width": 82,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "",
+      "name": "s_pdq",
+      "label": "",
+      "value": "",
+      "text": "All Orders this Week*No OrdersAdded and Removed OffersAll  Sales OrdersAll Orders TodayOpen Sales OrdersOrders with Credit Assignment Crediting ErrorsOrders with Credit Assignment System ErrorsSWLS",
+      "x": 1650,
+      "y": 24,
+      "width": 162,
+      "height": 36,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "srch_toolbar_option",
+      "name": "",
+      "label": "Advanced Options",
+      "value": "",
+      "text": "Advanced Options",
+      "x": 1443,
+      "y": 20,
+      "width": 39,
+      "height": 40,
+      "color": "rgb(0, 50, 92)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 50, 92)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "17px",
+      "fontFamily": "oracle",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "oracle",
+        "fontSize": 17,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 50, 92)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "srch_toolbar_text_box",
+      "name": "",
+      "label": "Search Text Box ",
+      "value": "",
+      "text": "Search Text Box",
+      "x": 1482,
+      "y": 24,
+      "width": 162,
+      "height": 36,
+      "color": "rgb(41, 48, 63)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(114, 119, 128)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "5px 2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(114, 119, 128)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(41, 48, 63)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-227",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Home",
+      "x": 24,
+      "y": 72,
+      "width": 71,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-228",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Customer Overview",
+      "x": 118,
+      "y": 72,
+      "width": 168,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-229",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Cases",
+      "x": 309,
+      "y": 72,
+      "width": 73,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-230",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Connection",
+      "x": 406,
+      "y": 72,
+      "width": 109,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-231",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Channel Validation",
+      "x": 537,
+      "y": 72,
+      "width": 161,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-232",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Service Request",
+      "x": 722,
+      "y": 72,
+      "width": 145,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-233",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Customer Accounts",
+      "x": 890,
+      "y": 72,
+      "width": 167,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-234",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Assets",
+      "x": 1080,
+      "y": 72,
+      "width": 76,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-235",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "CVP Operations",
+      "x": 1179,
+      "y": 72,
+      "width": 143,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-236",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales\\Decline Information",
+      "x": 1345,
+      "y": 72,
+      "width": 210,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-237",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Activities",
+      "x": 1578,
+      "y": 72,
+      "width": 91,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-272",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales Calculator",
+      "x": 1693,
+      "y": 72,
+      "width": 153,
+      "height": 44,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68) rgb(0, 34, 68) rgb(230, 0, 0)",
+      "borderWidth": "0px 0px 2px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 700,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "j_s_sctrl_tabScreen",
+      "name": "",
+      "label": "First Level View Bar",
+      "value": "",
+      "text": "Activities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard",
+      "x": 1868,
+      "y": 80,
+      "width": 22,
+      "height": 42,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 16.9,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-277",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales calculator",
+      "x": 24,
+      "y": 117,
+      "width": 108,
+      "height": 36,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(240, 242, 245)",
+      "borderColor": "rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(0, 34, 68)",
+      "borderWidth": "0.666667px 0.666667px 2px",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(240, 242, 245)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 700,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-278",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Search all quotes",
+      "x": 140,
+      "y": 117,
+      "width": 110,
+      "height": 34,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(240, 242, 245)",
+      "borderColor": "rgba(0, 0, 0, 0)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(240, 242, 245)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 300,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "vha-scj-step2-address",
+      "name": "",
+      "label": "",
+      "value": "117, pacifi",
+      "text": "117, pacifi",
+      "x": 45,
+      "y": 278,
+      "width": 961,
+      "height": 36,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 176, 202)",
+      "borderWidth": "2px",
+      "borderRadius": "4px 0px 0px 4px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 2,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(0, 176, 202)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "manualaddresscheckbox",
+      "name": "Manualaddresslookup",
+      "label": "",
+      "value": "Manualaddresslookup",
+      "text": "Manualaddresslookup",
+      "x": 45,
+      "y": 330,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "2px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 2,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "retrievenbnplanonlycheckbox",
+      "name": "RetrieveNBNBusinessPlanOnly",
+      "label": "",
+      "value": "RetrieveNBNBusinessPlanOnly",
+      "text": "RetrieveNBNBusinessPlanOnly",
+      "x": 45,
+      "y": 366,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "2px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 2,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "vha-scj-step2-cancelButton",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Exit",
+      "x": 45,
+      "y": 436,
+      "width": 51,
+      "height": 36,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(102, 101, 119)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "center",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(102, 101, 119)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "vha-scj-step2-nextButton",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Next",
+      "x": 1789,
+      "y": 436,
+      "width": 57,
+      "height": 36,
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(230, 0, 0)",
+      "borderColor": "rgb(255, 255, 255)",
+      "borderWidth": "0px",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "VERTICAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "center",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(230, 0, 0)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 24,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(255, 255, 255)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWETopHidden4",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEApplet4",
+      "name": "SWEApplet4",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEBottomHidden4",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWETopHidden1",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEApplet1",
+      "name": "SWEApplet1",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEBottomHidden1",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    }
+  ],
+  "visualSections": [
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "File",
+      "x": 146,
+      "y": 20,
+      "width": 33,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Edit",
+      "x": 179,
+      "y": 20,
+      "width": 34,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "View",
+      "x": 213,
+      "y": 20,
+      "width": 40,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Navigate",
+      "x": 253,
+      "y": 20,
+      "width": 65,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Query",
+      "x": 318,
+      "y": 20,
+      "width": 48,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Tools",
+      "x": 366,
+      "y": 20,
+      "width": 43,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Help",
+      "x": 409,
+      "y": 20,
+      "width": 39,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Site Map",
+      "x": 448,
+      "y": 20,
+      "width": 65,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Tasks",
+      "x": 513,
+      "y": 20,
+      "width": 46,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "iHelp",
+      "x": 559,
+      "y": 20,
+      "width": 42,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Quick Links",
+      "x": 601,
+      "y": 20,
+      "width": 82,
+      "height": 40,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "",
+      "name": "s_pdq",
+      "label": "",
+      "value": "",
+      "text": "All Orders this Week*No OrdersAdded and Removed OffersAll  Sales OrdersAll Orders TodayOpen Sales OrdersOrders with Credit Assignment Crediting ErrorsOrders with Credit Assignment System ErrorsSWLS",
+      "x": 1650,
+      "y": 24,
+      "width": 162,
+      "height": 36,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "srch_toolbar_option",
+      "name": "",
+      "label": "Advanced Options",
+      "value": "",
+      "text": "Advanced Options",
+      "x": 1443,
+      "y": 20,
+      "width": 39,
+      "height": 40,
+      "color": "rgb(0, 50, 92)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 50, 92)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "17px",
+      "fontFamily": "oracle",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "oracle",
+        "fontSize": 17,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 50, 92)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "srch_toolbar_text_box",
+      "name": "",
+      "label": "Search Text Box ",
+      "value": "",
+      "text": "Search Text Box",
+      "x": 1482,
+      "y": 24,
+      "width": 162,
+      "height": 36,
+      "color": "rgb(41, 48, 63)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(114, 119, 128)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "5px 2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(114, 119, 128)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 40,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(41, 48, 63)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-227",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Home",
+      "x": 24,
+      "y": 72,
+      "width": 71,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-228",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Customer Overview",
+      "x": 118,
+      "y": 72,
+      "width": 168,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-229",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Cases",
+      "x": 309,
+      "y": 72,
+      "width": 73,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-230",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Connection",
+      "x": 406,
+      "y": 72,
+      "width": 109,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-231",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Channel Validation",
+      "x": 537,
+      "y": 72,
+      "width": 161,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-232",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Service Request",
+      "x": 722,
+      "y": 72,
+      "width": 145,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-233",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Customer Accounts",
+      "x": 890,
+      "y": 72,
+      "width": 167,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-234",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Assets",
+      "x": 1080,
+      "y": 72,
+      "width": 76,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-235",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "CVP Operations",
+      "x": 1179,
+      "y": 72,
+      "width": 143,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-236",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales\\Decline Information",
+      "x": 1345,
+      "y": 72,
+      "width": 210,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-237",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Activities",
+      "x": 1578,
+      "y": 72,
+      "width": 91,
+      "height": 42,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68)",
+      "borderWidth": "0px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-272",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales Calculator",
+      "x": 1693,
+      "y": 72,
+      "width": 153,
+      "height": 44,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 34, 68) rgb(0, 34, 68) rgb(230, 0, 0)",
+      "borderWidth": "0px 0px 2px",
+      "borderRadius": "5px 5px 0px 0px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "5px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 5,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(255, 255, 255)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 700,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "j_s_sctrl_tabScreen",
+      "name": "",
+      "label": "First Level View Bar",
+      "value": "",
+      "text": "Activities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard",
+      "x": 1868,
+      "y": 80,
+      "width": 22,
+      "height": 42,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 16.9,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-277",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Sales calculator",
+      "x": 24,
+      "y": 117,
+      "width": 108,
+      "height": 36,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(240, 242, 245)",
+      "borderColor": "rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(0, 34, 68)",
+      "borderWidth": "0.666667px 0.666667px 2px",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(240, 242, 245)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 700,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "ui-id-278",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Search all quotes",
+      "x": 140,
+      "y": 117,
+      "width": 110,
+      "height": 34,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(240, 242, 245)",
+      "borderColor": "rgba(0, 0, 0, 0)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "0px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(240, 242, 245)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 300,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "vha-scj-step2-address",
+      "name": "",
+      "label": "",
+      "value": "117, pacifi",
+      "text": "117, pacifi",
+      "x": 45,
+      "y": 278,
+      "width": 961,
+      "height": 36,
+      "color": "rgb(0, 34, 68)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(0, 176, 202)",
+      "borderWidth": "2px",
+      "borderRadius": "4px 0px 0px 4px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 2,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(0, 176, 202)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 34, 68)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "manualaddresscheckbox",
+      "name": "Manualaddresslookup",
+      "label": "",
+      "value": "Manualaddresslookup",
+      "text": "Manualaddresslookup",
+      "x": 45,
+      "y": 330,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "2px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 2,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "retrievenbnplanonlycheckbox",
+      "name": "RetrieveNBNBusinessPlanOnly",
+      "label": "",
+      "value": "RetrieveNBNBusinessPlanOnly",
+      "text": "RetrieveNBNBusinessPlanOnly",
+      "x": 45,
+      "y": 366,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "2px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "2px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 2,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "vha-scj-step2-cancelButton",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Exit",
+      "x": 45,
+      "y": 436,
+      "width": 51,
+      "height": 36,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(102, 101, 119)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "14px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "center",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(102, 101, 119)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeightPx": 21,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": "vha-scj-step2-nextButton",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "Next",
+      "x": 1789,
+      "y": 436,
+      "width": 57,
+      "height": 36,
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(230, 0, 0)",
+      "borderColor": "rgb(255, 255, 255)",
+      "borderWidth": "0px",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontFamily": "Arial",
+      "padding": "8px 12px",
+      "layout": {
+        "mode": "VERTICAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "center",
+        "counterAxisAlign": "center",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(230, 0, 0)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 24,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(255, 255, 255)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWETopHidden4",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEApplet4",
+      "name": "SWEApplet4",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEBottomHidden4",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 29,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWETopHidden1",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEApplet1",
+      "name": "SWEApplet1",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "SWEBottomHidden1",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 25,
+      "y": 516,
+      "width": 0,
+      "height": 0,
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(51, 51, 51)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeightPx": 19.5,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(51, 51, 51)",
+        "textAlignHorizontal": "left",
+        "textAlignVertical": "TOP"
+      }
+    }
+  ],
+  "textElements": [
+    {
+      "text": "File",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 151,
+        "y": 32,
+        "width": 23,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 146,
+          "y": 20,
+          "width": 33,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Edit",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 184,
+        "y": 32,
+        "width": 24,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 179,
+          "y": 20,
+          "width": 34,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "View",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 218,
+        "y": 32,
+        "width": 30,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 213,
+          "y": 20,
+          "width": 40,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Navigate",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 258,
+        "y": 32,
+        "width": 55,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 253,
+          "y": 20,
+          "width": 65,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Query",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 323,
+        "y": 32,
+        "width": 38,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 318,
+          "y": 20,
+          "width": 48,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Tools",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 371,
+        "y": 32,
+        "width": 33,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 366,
+          "y": 20,
+          "width": 43,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Help",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 414,
+        "y": 32,
+        "width": 29,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 409,
+          "y": 20,
+          "width": 39,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Site Map",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 453,
+        "y": 32,
+        "width": 55,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 448,
+          "y": 20,
+          "width": 65,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Tasks",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 518,
+        "y": 32,
+        "width": 36,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 513,
+          "y": 20,
+          "width": 46,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "iHelp",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 564,
+        "y": 32,
+        "width": 32,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 559,
+          "y": 20,
+          "width": 42,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Quick Links",
+      "tag": "SPAN",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 606,
+        "y": 32,
+        "width": 72,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "",
+        "role": "menuitem",
+        "bounds": {
+          "x": 601,
+          "y": 20,
+          "width": 82,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(51, 51, 51)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Home",
+      "tag": "A",
+      "id": "ui-id-227",
+      "role": "",
+      "bounds": {
+        "x": 52,
+        "y": 82,
+        "width": 43,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-227",
+        "role": "",
+        "bounds": {
+          "x": 24,
+          "y": 72,
+          "width": 71,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Customer Overview",
+      "tag": "A",
+      "id": "ui-id-228",
+      "role": "",
+      "bounds": {
+        "x": 146,
+        "y": 82,
+        "width": 140,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-228",
+        "role": "",
+        "bounds": {
+          "x": 118,
+          "y": 72,
+          "width": 168,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Cases",
+      "tag": "A",
+      "id": "ui-id-229",
+      "role": "",
+      "bounds": {
+        "x": 337,
+        "y": 82,
+        "width": 45,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-229",
+        "role": "",
+        "bounds": {
+          "x": 309,
+          "y": 72,
+          "width": 73,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Connection",
+      "tag": "A",
+      "id": "ui-id-230",
+      "role": "",
+      "bounds": {
+        "x": 434,
+        "y": 82,
+        "width": 81,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-230",
+        "role": "",
+        "bounds": {
+          "x": 406,
+          "y": 72,
+          "width": 109,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Channel Validation",
+      "tag": "A",
+      "id": "ui-id-231",
+      "role": "",
+      "bounds": {
+        "x": 565,
+        "y": 82,
+        "width": 133,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-231",
+        "role": "",
+        "bounds": {
+          "x": 537,
+          "y": 72,
+          "width": 161,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Service Request",
+      "tag": "A",
+      "id": "ui-id-232",
+      "role": "",
+      "bounds": {
+        "x": 750,
+        "y": 82,
+        "width": 117,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-232",
+        "role": "",
+        "bounds": {
+          "x": 722,
+          "y": 72,
+          "width": 145,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Customer Accounts",
+      "tag": "A",
+      "id": "ui-id-233",
+      "role": "",
+      "bounds": {
+        "x": 918,
+        "y": 82,
+        "width": 139,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-233",
+        "role": "",
+        "bounds": {
+          "x": 890,
+          "y": 72,
+          "width": 167,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Assets",
+      "tag": "A",
+      "id": "ui-id-234",
+      "role": "",
+      "bounds": {
+        "x": 1108,
+        "y": 82,
+        "width": 48,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-234",
+        "role": "",
+        "bounds": {
+          "x": 1080,
+          "y": 72,
+          "width": 76,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "CVP Operations",
+      "tag": "A",
+      "id": "ui-id-235",
+      "role": "",
+      "bounds": {
+        "x": 1207,
+        "y": 82,
+        "width": 115,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-235",
+        "role": "",
+        "bounds": {
+          "x": 1179,
+          "y": 72,
+          "width": 143,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Sales\\Decline Information",
+      "tag": "A",
+      "id": "ui-id-236",
+      "role": "",
+      "bounds": {
+        "x": 1373,
+        "y": 82,
+        "width": 182,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-236",
+        "role": "",
+        "bounds": {
+          "x": 1345,
+          "y": 72,
+          "width": 210,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Activities",
+      "tag": "A",
+      "id": "ui-id-237",
+      "role": "",
+      "bounds": {
+        "x": 1606,
+        "y": 82,
+        "width": 63,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-237",
+        "role": "",
+        "bounds": {
+          "x": 1578,
+          "y": 72,
+          "width": 91,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Sales Calculator",
+      "tag": "A",
+      "id": "ui-id-272",
+      "role": "",
+      "bounds": {
+        "x": 1721,
+        "y": 82,
+        "width": 125,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-272",
+        "role": "",
+        "bounds": {
+          "x": 1693,
+          "y": 72,
+          "width": 153,
+          "height": 44
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Sales calculator",
+      "tag": "A",
+      "id": "ui-id-277",
+      "role": "",
+      "bounds": {
+        "x": 25,
+        "y": 125,
+        "width": 107,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-277",
+        "role": "",
+        "bounds": {
+          "x": 24,
+          "y": 117,
+          "width": 108,
+          "height": 36
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "14px",
+          "fontWeight": "700",
+          "lineHeight": "16px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Search all quotes",
+      "tag": "A",
+      "id": "ui-id-278",
+      "role": "",
+      "bounds": {
+        "x": 141,
+        "y": 125,
+        "width": 108,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "300",
+        "lineHeight": "16px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-278",
+        "role": "",
+        "bounds": {
+          "x": 140,
+          "y": 117,
+          "width": 110,
+          "height": 34
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "14px",
+          "fontWeight": "300",
+          "lineHeight": "16px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "SELECT",
+        "id": "j_s_sctrl_tabScreen",
+        "name": "",
+        "type": "select-one",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Coverage check",
+      "tag": "DIV",
+      "id": "vha-scj-step2-heading",
+      "role": "",
+      "bounds": {
+        "x": 45,
+        "y": 200,
+        "width": 173,
+        "height": 27
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "lineHeight": "32px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "DIV",
+        "id": "_sweview",
+        "role": "main",
+        "bounds": {
+          "x": 1,
+          "y": 154,
+          "width": 1905,
+          "height": 848
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "19.5px",
+          "color": "rgb(33, 37, 41)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Address lookup",
+      "tag": "DIV",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 45,
+        "y": 250,
+        "width": 110,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "DIV",
+        "id": "_sweview",
+        "role": "main",
+        "bounds": {
+          "x": 1,
+          "y": 154,
+          "width": 1905,
+          "height": 848
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "19.5px",
+          "color": "rgb(33, 37, 41)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "INPUT",
+        "id": "vha-scj-step2-address",
+        "name": "",
+        "type": "text",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Manual address lookup",
+      "tag": "LABEL",
+      "id": "manualaddresslookuplable",
+      "role": "",
+      "bounds": {
+        "x": 74,
+        "y": 330,
+        "width": 165,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LABEL",
+        "id": "manualaddresslookuplable",
+        "role": "",
+        "bounds": {
+          "x": 69,
+          "y": 330,
+          "width": 170,
+          "height": 20
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "left",
+          "letterSpacing": "0%",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": {
+        "text": "Manual address lookup",
+        "id": "manualaddresslookuplable",
+        "for": "Manualaddresslookup",
+        "control": null
+      },
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "INPUT",
+        "id": "manualaddresscheckbox",
+        "name": "Manualaddresslookup",
+        "type": "checkbox",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Retrieve NBN Business Plan only",
+      "tag": "LABEL",
+      "id": "retrievenbnplanonlylable",
+      "role": "",
+      "bounds": {
+        "x": 73,
+        "y": 366,
+        "width": 237,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LABEL",
+        "id": "retrievenbnplanonlylable",
+        "role": "",
+        "bounds": {
+          "x": 69,
+          "y": 366,
+          "width": 241,
+          "height": 20
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "left",
+          "letterSpacing": "0%",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": {
+        "text": "Retrieve NBN Business Plan only",
+        "id": "retrievenbnplanonlylable",
+        "for": "RetrieveNBNBusinessPlanOnly",
+        "control": null
+      },
+      "nearbyControl": {
+        "relation": "nearest-shared-container",
+        "tag": "INPUT",
+        "id": "retrievenbnplanonlycheckbox",
+        "name": "RetrieveNBNBusinessPlanOnly",
+        "type": "checkbox",
+        "required": false
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Exit",
+      "tag": "BUTTON",
+      "id": "vha-scj-step2-cancelButton",
+      "role": "",
+      "bounds": {
+        "x": 58,
+        "y": 446,
+        "width": 23,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(0, 0, 0)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "BUTTON",
+        "id": "vha-scj-step2-cancelButton",
+        "role": "",
+        "bounds": {
+          "x": 45,
+          "y": 436,
+          "width": 51,
+          "height": 36
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "21px",
+          "color": "rgb(0, 0, 0)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Next",
+      "tag": "BUTTON",
+      "id": "vha-scj-step2-nextButton",
+      "role": "",
+      "bounds": {
+        "x": 1801,
+        "y": 444,
+        "width": 33,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "BUTTON",
+        "id": "vha-scj-step2-nextButton",
+        "role": "",
+        "bounds": {
+          "x": 1789,
+          "y": 436,
+          "width": 57,
+          "height": 36
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "color": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Smart Agent",
+      "tag": "DIV",
+      "id": "SendTextFloaterText",
+      "role": "",
+      "bounds": {
+        "x": 1799,
+        "y": 974,
+        "width": 86,
+        "height": 17
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "15.6px",
+        "fontWeight": "400",
+        "lineHeight": "23.4px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "PACIFIC PLACE 117 PACIFIC BVD, BUDDINA QLD 4575",
+      "tag": "DIV",
+      "id": "ui-id-292",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 366,
+        "width": 359,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC CR, MAIANBAR NSW 2230",
+      "tag": "DIV",
+      "id": "ui-id-293",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 395,
+        "width": 257,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC DR, DEEPWATER QLD 4674",
+      "tag": "DIV",
+      "id": "ui-id-294",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 424,
+        "width": 267,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC DR, HAY POINT QLD 4740",
+      "tag": "DIV",
+      "id": "ui-id-295",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 453,
+        "width": 254,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC DR, PORT MACQUARIE NSW 2444",
+      "tag": "DIV",
+      "id": "ui-id-296",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 482,
+        "width": 311,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC HAVEN CCT, PACIFIC HAVEN QLD 4659",
+      "tag": "DIV",
+      "id": "ui-id-297",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 511,
+        "width": 343,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC HEIGHTS RD, PACIFIC HEIGHTS QLD 4703",
+      "tag": "DIV",
+      "id": "ui-id-298",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 540,
+        "width": 366,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC HWY, BROADWATER NSW 2472",
+      "tag": "DIV",
+      "id": "ui-id-299",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 569,
+        "width": 293,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC HWY, CHARMHAVEN NSW 2263",
+      "tag": "DIV",
+      "id": "ui-id-300",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 598,
+        "width": 293,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "117 PACIFIC HWY, HORNSBY NSW 2077",
+      "tag": "DIV",
+      "id": "ui-id-301",
+      "role": "",
+      "bounds": {
+        "x": 59,
+        "y": 627,
+        "width": 264,
+        "height": 15
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "color": "rgb(51, 51, 51)",
+        "textAlign": "left",
+        "letterSpacing": "0%",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "10 results are available, use up and down arrow keys to navigate.",
+      "tag": "DIV",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": -1,
+        "y": 1001,
+        "width": 55,
+        "height": 229
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "19.5px",
+        "color": "rgb(33, 37, 41)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "DIV",
+        "id": "",
+        "role": "status",
+        "bounds": {
+          "x": -1,
+          "y": 999,
+          "width": 1,
+          "height": 1
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "19.5px",
+          "color": "rgb(33, 37, 41)",
+          "textAlign": "left",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": null,
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/profileIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1843,
+        "y": 20,
+        "width": 39,
+        "height": 40
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "LI",
+      "id": "tb_0",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 50, 92)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LI",
+        "id": "tb_0",
+        "role": "menuitem",
+        "bounds": {
+          "x": 1843,
+          "y": 20,
+          "width": 39,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "oracle",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(0, 50, 92)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/communicationChatIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1803,
+        "y": 20,
+        "width": 39,
+        "height": 40
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "LI",
+      "id": "tb_1",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 50, 92)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LI",
+        "id": "tb_1",
+        "role": "menuitem",
+        "bounds": {
+          "x": 1803,
+          "y": 20,
+          "width": 39,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "oracle",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(0, 50, 92)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "\ue661",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1443,
+        "y": 20,
+        "width": 39,
+        "height": 40
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "BUTTON",
+      "id": "srch_toolbar_option",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "40px",
+        "color": "rgb(0, 50, 92)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "BUTTON",
+        "id": "srch_toolbar_option",
+        "role": "button",
+        "bounds": {
+          "x": 1443,
+          "y": 20,
+          "width": 39,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "oracle",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "40px",
+          "color": "rgb(0, 50, 92)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/Home.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 24,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-227",
+        "role": "",
+        "bounds": {
+          "x": 24,
+          "y": 72,
+          "width": 71,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/connectionIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 118,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-228",
+        "role": "",
+        "bounds": {
+          "x": 118,
+          "y": 72,
+          "width": 168,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/defaultMenuIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 309,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-229",
+        "role": "",
+        "bounds": {
+          "x": 309,
+          "y": 72,
+          "width": 73,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/connectionIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 406,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-230",
+        "role": "",
+        "bounds": {
+          "x": 406,
+          "y": 72,
+          "width": 109,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/defaultMenuIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 537,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-231",
+        "role": "",
+        "bounds": {
+          "x": 537,
+          "y": 72,
+          "width": 161,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/serviceRequest.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 722,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-232",
+        "role": "",
+        "bounds": {
+          "x": 722,
+          "y": 72,
+          "width": 145,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/customerIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 890,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-233",
+        "role": "",
+        "bounds": {
+          "x": 890,
+          "y": 72,
+          "width": 167,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/assetIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1080,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-234",
+        "role": "",
+        "bounds": {
+          "x": 1080,
+          "y": 72,
+          "width": 76,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/defaultMenuIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1179,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-235",
+        "role": "",
+        "bounds": {
+          "x": 1179,
+          "y": 72,
+          "width": 143,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/defaultMenuIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1345,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-236",
+        "role": "",
+        "bounds": {
+          "x": 1345,
+          "y": 72,
+          "width": 210,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/activityIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1578,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-237",
+        "role": "",
+        "bounds": {
+          "x": 1578,
+          "y": 72,
+          "width": 91,
+          "height": 42
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/defaultMenuIcon.svg\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1693,
+        "y": 77,
+        "width": 20,
+        "height": 20
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "SPAN",
+      "id": "",
+      "style": {
+        "fontFamily": "oracle",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "ui-id-272",
+        "role": "",
+        "bounds": {
+          "x": 1693,
+          "y": 72,
+          "width": 153,
+          "height": 44
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "700",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "url(\"https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/images/custom/menu-icons/smart_agent_icon.png\")",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1775,
+        "y": 964,
+        "width": 110,
+        "height": 31
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "DIV",
+      "id": "SendTextFloaterText",
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "15.6px",
+        "fontWeight": "400",
+        "lineHeight": "23.4px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "left",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    }
+  ],
+  "capturedAt": "2026-11-05T06:54:14.581670+00:00",
+  "formInputs": [
+    {
+      "id": "",
+      "name": "s_pdq",
+      "type": "select-one",
+      "label": "",
+      "placeholder": "",
+      "value": "",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "srch_toolbar_text_box",
+      "name": "",
+      "type": "text",
+      "label": "Search Text Box ",
+      "placeholder": "",
+      "value": "",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "j_s_sctrl_tabScreen",
+      "name": "",
+      "type": "select-one",
+      "label": "First Level View Bar",
+      "placeholder": "",
+      "value": "",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "vha-scj-step2-address",
+      "name": "",
+      "type": "text",
+      "label": "",
+      "placeholder": "Search",
+      "value": "117, pacifi",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "manualaddresscheckbox",
+      "name": "Manualaddresslookup",
+      "type": "checkbox",
+      "label": "",
+      "placeholder": "",
+      "value": "Manualaddresslookup",
+      "disabled": false,
+      "checked": false,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "retrievenbnplanonlycheckbox",
+      "name": "RetrieveNBNBusinessPlanOnly",
+      "type": "checkbox",
+      "label": "",
+      "placeholder": "",
+      "value": "RetrieveNBNBusinessPlanOnly",
+      "disabled": false,
+      "checked": false,
+      "nativeRequired": false,
+      "ariaRequired": null
+    }
+  ],
+  "page": "Siebel"
+}

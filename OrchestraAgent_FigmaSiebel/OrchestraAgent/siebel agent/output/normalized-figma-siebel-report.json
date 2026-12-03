@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-11-02T06:09:03.446200+00:00",
+  "files": {
+    "figma": "lead-capture-new-customer-visual-properties.json",
+    "siebel": "output\\sales-calculator-page.json"
+  },
+  "summary": {
+    "matchedCount": 1,
+    "unmatchedCount": 12,
+    "missingCount": 0
+  },
+  "matched": [
+    {
+      "section": "enter new customer details",
+      "status": "matched",
+      "sourceValue": "Enter new customer details",
+      "targetValue": "Enter new customer details",
+      "reason": "Normalized match after filtering runtime noise and comparing only essential UI attributes."
+    }
+  ],
+  "unmatched": [
+    {
+      "section": "sales calculator",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Sales calculator:",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "search all quotes",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Search all quotes",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "first name",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "First name",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "last name",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Last name",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "next",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Next",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "home",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Home",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "customer overview",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Customer Overview",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "cases",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Cases",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "connection",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Connection",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "channel validation",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Channel Validation",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "service request",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Service Request",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    },
+    {
+      "section": "customer accounts",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Customer Accounts",
+      "reason": "Detected in Siebel page capture but not found in the normalized Figma reference tree."
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,160 @@
+name: Generate Test Cases
+
+on:
+  workflow_dispatch:
+    inputs:
+      file1_url:
+        description: "J1 Mobile PLP requirements catalog URL (.md)"
+        required: true
+        type: string
+      file2_url:
+        description: "UI test-data token registry URL (.csv)"
+        required: true
+        type: string
+      file3_url:
+        description: "UI reference data workbook URL (.xlsx; include Orchestra Config and Data sheets)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  testcase-generation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    env:
+      UI_ROOT: UI_testcases_generation/UI_testcases_generation
+      ORCHESTRA_ROOT: OrchestraAgent_FigmaSiebel/OrchestraAgent
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install \
+            -r "$ORCHESTRA_ROOT/siebel agent/requirements.txt" \
+            -r "$ORCHESTRA_ROOT/figma-extraction-standalone/requirements.txt"
+          python -m playwright install --with-deps chromium chrome
+
+      - name: Download UI Agent Input Files
+        env:
+          FILE1_URL: ${{ inputs.file1_url }}
+          FILE2_URL: ${{ inputs.file2_url }}
+          FILE3_URL: ${{ inputs.file3_url }}
+        run: |
+          mkdir -p inputs
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE1_URL" -o inputs/requirements.md
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE2_URL" -o inputs/test_data_tokens.csv
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 30 --max-time 300 --proto '=https' --proto-redir '=https' "$FILE3_URL" -o inputs/data.xlsx
+
+      - name: Route Inputs to UI Testcases Generation Agent
+        run: |
+          mkdir -p "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator" "$UI_ROOT/expected_outcome"
+          cp inputs/requirements.md "$UI_ROOT/Output/Agent_1_uiux-requirements-catalog-generator/mobile_plp_flow_from_figma.md"
+          cp inputs/test_data_tokens.csv "$UI_ROOT/test_data_tokens_template.csv"
+          cp inputs/data.xlsx "$UI_ROOT/expected_outcome/TOM_Data_globalized.xlsx"
+          python - <<'PY'
+          import openpyxl
+
+          workbook = openpyxl.load_workbook("inputs/data.xlsx", read_only=True)
+          required = {"Common_Parameters", "TOM_Data", "Missing_Data", "TOM_Readiness", "Config", "Data"}
+          missing = required.difference(workbook.sheetnames)
+          workbook.close()
+          if missing:
+              raise SystemExit(f"Input file 3 is missing required sheets: {', '.join(sorted(missing))}")
+          PY
+
+      - name: Execute UI Testcases Generation Agent
+        working-directory: UI_testcases_generation/UI_testcases_generation
+        run: |
+          python scripts/generate_j1_mplp_suite.py
+          test -s Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx
+
+      - name: Pass testcases_all to OrchestraAgent
+        run: |
+          cp "$UI_ROOT/Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx" "$ORCHESTRA_ROOT/testcases.xlsx"
+          cp inputs/data.xlsx "$ORCHESTRA_ROOT/data.xlsx"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import openpyxl
+
+          path = Path(os.environ["ORCHESTRA_ROOT"]) / "data.xlsx"
+          workbook = openpyxl.load_workbook(path)
+          sheet = workbook["Config"]
+          settings = {
+            "testcase_id_column": "TOM_NUM",
+            "testcase_steps_column": "Order_Steps",
+            "browser_channel": "chromium",
+            "fallback_browser_channel": "chrome",
+            "headless": True,
+          }
+          for row in sheet.iter_rows(min_row=2):
+            key = str(row[0].value or "").strip()
+            if key in settings:
+              row[1].value = settings.pop(key)
+          for key, value in settings.items():
+            sheet.append([key, value])
+          workbook.save(path)
+          workbook.close()
+          PY
+          mkdir -p artifacts
+          cp "$UI_ROOT/Output/Agent_2_uiux-test-case-generator/testcases_all.xlsx" artifacts/testcases_all.xlsx
+
+      - name: Upload Generated Test Cases
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-testcases
+          path: artifacts/testcases_all.xlsx
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Execute OrchestraAgent - Siebel Capture
+        working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
+        env:
+          SIEBEL_URL: ${{ secrets.SIEBEL_URL }}
+          SIEBEL_USERNAME: ${{ secrets.SIEBEL_USERNAME }}
+          SIEBEL_PASSWORD: ${{ secrets.SIEBEL_PASSWORD }}
+        run: xvfb-run -a python orchestrator.py --stage 1 --no-prompt
+
+      - name: Execute OrchestraAgent - Figma Extraction
+        working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
+        env:
+          FIGMA_API_TOKEN: ${{ secrets.FIGMA_API_TOKEN }}
+          FIGMA_FILE_KEY: ${{ vars.FIGMA_FILE_KEY }}
+        run: python orchestrator.py --stage 2 --no-prompt
+
+      - name: Execute OrchestraAgent - Visual Comparison
+        working-directory: OrchestraAgent_FigmaSiebel/OrchestraAgent
+        run: python orchestrator.py --stage 3 --auto-confirm --no-prompt
+
+      - name: Verify Output
+        run: |
+          test -s "$ORCHESTRA_ROOT/testcases.xlsx"
+          cp "$ORCHESTRA_ROOT/testcases.xlsx" artifacts/3_testcases.xlsx
+          python - <<'PY'
+          import openpyxl
+
+          workbook = openpyxl.load_workbook("artifacts/3_testcases.xlsx", read_only=True)
+          if workbook.active.max_row < 2:
+              raise SystemExit("The output workbook contains no test cases")
+          workbook.close()
+          PY
+
+      - name: Upload Excel Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: orchestra-testcases
+          path: artifacts/3_testcases.xlsx
+          if-no-files-found: error
+          retention-days: 1

@@ -1,0 +1,786 @@
+{
+  "pageTitle": "Siebel eCommunications for Mobile Carriers - Australia-NNCARE",
+  "url": "https://ek4vlws0377.appc.tpgtelecom.com.au:9001/siebel/app/care/enu?SWECmd=Start",
+  "navigationStatus": "navigated",
+  "screen": {
+    "width": 1906,
+    "height": 1000
+  },
+  "heading": "",
+  "visibleText": "User ID\nPassword\nRemember my User ID",
+  "controls": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "s_swepi_1",
+      "name": "SWEUserName",
+      "label": "User ID",
+      "value": "[REDACTED]",
+      "text": "",
+      "x": 1131,
+      "y": 143,
+      "width": 711,
+      "height": 44,
+      "color": "rgb(41, 48, 63)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "6px 10px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(20, 116, 191)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(41, 48, 63)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "password",
+      "id": "s_swepi_2",
+      "name": "SWEPassword",
+      "label": "Password",
+      "value": "[REDACTED]",
+      "text": "",
+      "x": 1131,
+      "y": 257,
+      "width": 711,
+      "height": 44,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "6px 10px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "s_swepi_3",
+      "name": "SWERememberUser",
+      "label": "Remember my User ID",
+      "value": "[REDACTED]",
+      "text": "Yes",
+      "x": 1135,
+      "y": 346,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "s_swepi_22",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 1131,
+      "y": 409,
+      "width": 701,
+      "height": 40,
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(230, 0, 0)",
+      "borderColor": "rgb(255, 255, 255)",
+      "borderWidth": "0px",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "12px 16px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(230, 0, 0)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(255, 255, 255)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    }
+  ],
+  "visualSections": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "s_swepi_1",
+      "name": "SWEUserName",
+      "label": "User ID",
+      "value": "[REDACTED]",
+      "text": "",
+      "x": 1131,
+      "y": 143,
+      "width": 711,
+      "height": 44,
+      "color": "rgb(41, 48, 63)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "6px 10px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "color": "rgb(20, 116, 191)",
+          "radius": 0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(41, 48, 63)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "password",
+      "id": "s_swepi_2",
+      "name": "SWEPassword",
+      "label": "Password",
+      "value": "[REDACTED]",
+      "text": "",
+      "x": 1131,
+      "y": 257,
+      "width": 711,
+      "height": 44,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(163, 163, 173)",
+      "borderWidth": "0.666667px",
+      "borderRadius": "4px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "6px 10px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(255, 255, 255)"
+        }
+      ],
+      "border": {
+        "weight": 0.666667,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "color": "rgb(163, 163, 173)"
+          }
+        ]
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "id": "s_swepi_3",
+      "name": "SWERememberUser",
+      "label": "Remember my User ID",
+      "value": "[REDACTED]",
+      "text": "Yes",
+      "x": 1135,
+      "y": 346,
+      "width": 20,
+      "height": 20,
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)",
+      "borderWidth": "0px",
+      "borderRadius": "0px",
+      "fontSize": "13.3333px",
+      "fontFamily": "Arial",
+      "padding": "0px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 0,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Arial",
+        "fontSize": 13.3333,
+        "fontWeight": 400,
+        "lineHeightPx": 0,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(0, 0, 0)",
+        "textAlignHorizontal": "start",
+        "textAlignVertical": "TOP"
+      }
+    },
+    {
+      "tag": "A",
+      "type": "",
+      "id": "s_swepi_22",
+      "name": "",
+      "label": "",
+      "value": "",
+      "text": "",
+      "x": 1131,
+      "y": 409,
+      "width": 701,
+      "height": 40,
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(230, 0, 0)",
+      "borderColor": "rgb(255, 255, 255)",
+      "borderWidth": "0px",
+      "borderRadius": "4px",
+      "fontSize": "16px",
+      "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "padding": "12px 16px",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisAlign": "normal",
+        "counterAxisAlign": "normal",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "rgb(230, 0, 0)"
+        }
+      ],
+      "border": {
+        "weight": 0,
+        "strokes": []
+      },
+      "cornerRadius": 4,
+      "effects": [],
+      "typography": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "PIXELS",
+        "letterSpacing": 0,
+        "color": "rgb(255, 255, 255)",
+        "textAlignHorizontal": "center",
+        "textAlignVertical": "TOP"
+      }
+    }
+  ],
+  "textElements": [
+    {
+      "text": "User ID",
+      "tag": "LABEL",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 1131,
+        "y": 114,
+        "width": 54,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "start",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LABEL",
+        "id": "",
+        "role": "",
+        "bounds": {
+          "x": 1131,
+          "y": 113,
+          "width": 54,
+          "height": 20
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "start",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": {
+        "text": "User ID",
+        "id": "",
+        "for": "s_swepi_1",
+        "control": {
+          "tag": "INPUT",
+          "id": "s_swepi_1",
+          "name": "SWEUserName",
+          "type": "text",
+          "required": false
+        }
+      },
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": false
+    },
+    {
+      "text": "Password",
+      "tag": "LABEL",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 1131,
+        "y": 228,
+        "width": 70,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "start",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LABEL",
+        "id": "",
+        "role": "",
+        "bounds": {
+          "x": 1131,
+          "y": 227,
+          "width": 70,
+          "height": 20
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "start",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": {
+        "text": "Password",
+        "id": "",
+        "for": "s_swepi_2",
+        "control": {
+          "tag": "INPUT",
+          "id": "s_swepi_2",
+          "name": "SWEPassword",
+          "type": "password",
+          "required": false
+        }
+      },
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": false
+    },
+    {
+      "text": "Remember my User ID",
+      "tag": "LABEL",
+      "id": "",
+      "role": "",
+      "bounds": {
+        "x": 1164,
+        "y": 348,
+        "width": 164,
+        "height": 18
+      },
+      "style": {
+        "fontFamily": "Arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "16px",
+        "color": "rgb(0, 34, 68)",
+        "textAlign": "start",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "LABEL",
+        "id": "",
+        "role": "",
+        "bounds": {
+          "x": 1164,
+          "y": 349,
+          "width": 164,
+          "height": 16
+        },
+        "style": {
+          "fontFamily": "Arial",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "16px",
+          "color": "rgb(0, 34, 68)",
+          "textAlign": "start",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "labelAssociation": {
+        "text": "Remember my User ID",
+        "id": "",
+        "for": "s_swepi_3",
+        "control": {
+          "tag": "INPUT",
+          "id": "s_swepi_3",
+          "name": "SWERememberUser",
+          "type": "checkbox",
+          "required": false
+        }
+      },
+      "nearbyControl": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": false
+    },
+    {
+      "text": "Siebel CRM Login",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1131,
+        "y": 48,
+        "width": 711,
+        "height": 25
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "DIV",
+      "id": "loginLogo",
+      "style": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "lineHeight": "25px",
+        "color": "rgb(0, 0, 0)",
+        "textAlign": "start",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "It is an offense to continue access without proper authorisation from TPG Telecom. TPG Telecom monitors all systems and workplaces for unauthorised access, improper use, user safety, and the security of physical and intellectual property.\u00c2\u00a0 Authorised individuals may continuously monitor these systems by electronic or manual review of activity and logs.\u00c2\u00a0 By using this system, you acknowledge that you understand and accept TPG Telecom's security and workplace policies.",
+      "source": "generated-content",
+      "pseudo": "::after",
+      "bounds": {
+        "x": 1131,
+        "y": 409,
+        "width": 711,
+        "height": 40
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "DIV",
+      "id": "",
+      "style": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "textAlign": "start",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": null,
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    },
+    {
+      "text": "Login",
+      "source": "generated-content",
+      "pseudo": "::before",
+      "bounds": {
+        "x": 1131,
+        "y": 409,
+        "width": 701,
+        "height": 40
+      },
+      "boundsSource": "generated-content-container",
+      "tag": "A",
+      "id": "s_swepi_22",
+      "style": {
+        "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "16px",
+        "color": "rgb(255, 255, 255)",
+        "textAlign": "center",
+        "letterSpacing": "normal",
+        "textDecorationLine": "none"
+      },
+      "semanticContext": {
+        "tag": "A",
+        "id": "s_swepi_22",
+        "role": "",
+        "bounds": {
+          "x": 1131,
+          "y": 409,
+          "width": 701,
+          "height": 40
+        },
+        "style": {
+          "fontFamily": "Roboto, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "16px",
+          "color": "rgb(255, 255, 255)",
+          "textAlign": "center",
+          "letterSpacing": "normal",
+          "textDecorationLine": "none"
+        }
+      },
+      "requiredMarkers": [],
+      "associatedFieldRequired": null
+    }
+  ],
+  "capturedAt": "2026-11-05T06:53:48.326516+00:00",
+  "formInputs": [
+    {
+      "id": "s_swepi_1",
+      "name": "SWEUserName",
+      "type": "text",
+      "label": "User ID",
+      "placeholder": "",
+      "value": "[REDACTED]",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "s_swepi_2",
+      "name": "SWEPassword",
+      "type": "password",
+      "label": "Password",
+      "placeholder": "",
+      "value": "[REDACTED]",
+      "disabled": false,
+      "checked": null,
+      "nativeRequired": false,
+      "ariaRequired": null
+    },
+    {
+      "id": "s_swepi_3",
+      "name": "SWERememberUser",
+      "type": "checkbox",
+      "label": "Remember my User ID",
+      "placeholder": "",
+      "value": "[REDACTED]",
+      "disabled": false,
+      "checked": false,
+      "nativeRequired": false,
+      "ariaRequired": null
+    }
+  ],
+  "page": "Siebel eCommunications for Mobile Carriers - Australia-NNCARE"
+}

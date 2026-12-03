@@ -1,0 +1,27 @@
+{
+  "name": "j1-flow-ui-comparison-agent",
+  "version": "1.0.0",
+  "description": "Node.js + Playwright agent for automated J1 UI comparison against reference screenshots.",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js",
+    "dry-run": "node src/agent.js --dry-run",
+    "test": "node src/agent.js --dry-run"
+  },
+  "keywords": [
+    "j1",
+    "playwright",
+    "ui-testing",
+    "visual-regression",
+    "screenshot-comparison"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pixelmatch": "^7.0.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.8",
+    "playwright": "^1.64.1"
+  }
+}

@@ -1,0 +1,18 @@
+Generate a Requirements Catalog.
+
+Figma Scope:
+Mobile PLP
+
+HLD Scope:
+Sales Calculator - New Customer
+
+Output File:
+mobile_plp_flow_from_figma.md
+
+Rules:
+- Use only scoped content.
+- Ignore unrelated journeys/screens/HLD sections.
+- Generate only Requirements Catalog (no test cases).
+- Include Traceability Notes with [Figma]/[HLD] tags.
+- Include Missing Requirements.
+Output: mobile_plp_flow_from_figma.md

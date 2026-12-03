@@ -1,0 +1,2316 @@
+﻿"TOM_NUM","User_Journey","TOM Description","Order_Steps","Post_Verification"
+"TOM_01","Mobile PLP - Page shell","Validate Mobile PLP page shell, quote context, and category tabs","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Edit beside Address Information.
+22. Wait for the Address Information edit fields to be displayed.
+23. Click Change Address.
+24. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+25. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+26. Wait for the selected address to be displayed in Primary Address.
+27. Click Discard.
+28. Wait for the Address Information edit fields to close.
+29. Click Next.
+30. Wait for the Sales calculator page to finish loading.","- Coverage check: under Address Information, the Primary Address field is displayed.
+- Coverage check: the Primary Address field shows {{EXISTING_PRIMARY_ADDRESS}}, or the {{ADDRESS_SEARCH}} address when the modify-and-Save steps were run.
+- Coverage check: a Shipping Address label is displayed beside Primary Address.
+- Coverage check: the text under Shipping Address is ""Same as primary address"".
+- Coverage check: an Edit button is displayed beside Address Information.
+- Coverage check (after Edit): Primary Address, PSMA Address search field, Change Address button, Manual Address check box, Shipping Address, and Same as primary address check box are displayed.
+- Coverage check (after Edit): Discard and Save buttons are displayed.
+- Coverage check (edit mode): after Change Address and the PSMA search, the selected {{ADDRESS_SEARCH}} address is filled in Primary Address.
+- Coverage check (after Discard): Primary Address shows the same address it showed before Edit was clicked.
+- Sales calculator is shown with Customer details: customer name, Active services, Approved services, Equipment limit remaining, and Credit check status.
+- Existing services lists {{EXISTING_POSTPAY_MSISDN}} with its plan, product, service status, View EEF, and Edit.
+- Coverage check results show the searched address and the Mobile coverage results.
+- Tabs Mobile phones, Tablets & MBB, Bundles, Wearables, and Accessories are shown.
+- The price summary shows Calculate Bundle & Save, View purchase & offer details, Create quote, and Create order."
+"TOM_02","Mobile PLP - Mobile phones tab default","Validate default controls and cards on Mobile phones tab","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.","- Mobile phones tab shows Search, Sort by (Most popular), Filter by brand (Apple, Samsung, Google, Other), and Suburb or postcode with Same as coverage check.
+- Mobile product cards show Brand name, Product name, In stock, From, Storage, Colour, Payment term, Device care, and Check store stock.
+- Plan cards show Plan name, Contract type, National calls, National SMS, IDD Zone 1, IDD Zone 2, Critical information summary, and Rates and charges."
+"TOM_03","Mobile PLP - Mobile phones pagination","Validate item counter and carousel pagination behavior","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click the next arrow on the device carousel.
+28. Click the previous arrow on the device carousel.","- Pagination shows the displayed item range and total number of items after each carousel move.
+- The Mobile phones tab remains selected."
+"TOM_04","Mobile PLP - Add to cart validation no selection","Validate Add to cart when no device and no plan are selected","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Leave all device cards unselected.
+27. Leave all plan tiles unselected.
+28. Click Update cart.","- Message shown: ""Please select plan or device.""
+- Cart updated is not shown.
+- The {{EXISTING_POSTPAY_MSISDN}} row remains marked Currently editing."
+"TOM_05","Mobile PLP - Add to cart validation missing plan","Validate Add to cart when device is selected but plan is missing","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Click Select on the {{DEVICE_1}} device card.
+27. Leave all plan tiles unselected.
+28. Click Update cart.","- Message shown: ""Please select plan.""
+- Cart updated is not shown.
+- The {{EXISTING_POSTPAY_MSISDN}} row remains marked Currently editing."
+"TOM_06","Mobile PLP - Plan-first selection","Validate plan-first selection updates Selected state","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Clear selection.","- The {{PLAN_1}} plan tile shows Selected before Clear selection.
+- After selecting {{PLAN_1}}, the device list refreshes to devices compatible with {{PLAN_1}} (HLD).
+- After Clear selection, {{PLAN_1}} no longer shows Selected."
+"TOM_07","Mobile PLP - Device-first selection","Validate device-first flow and compatible plan refresh","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{PLAN_1}} plan tile.","- After selecting {{DEVICE_1}}, the rate-plan list refreshes to plans compatible with {{DEVICE_1}} (HLD).
+- The {{DEVICE_1}} device card and the {{PLAN_1}} plan tile show Selected.
+- New services is unchanged until Add to cart is clicked (HLD)."
+"TOM_08","Mobile PLP - Add to cart success","Validate successful add to cart for device plus plan","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.","- New services shows New service 1 with {{PLAN_1}} and {{DEVICE_1}}, with Edit and Remove actions.
+- The price summary shows Recurring charges, One time charges, Due today, and Next expected monthly bill."
+"TOM_09","Mobile PLP - Service added toast","Validate Service added to cart notification state","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.","- Message shown: ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue.""
+- New services shows New service 1."
+"TOM_10","Mobile PLP - Add second service","Validate multi-service flow using Add new service","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Add new service.
+36. Select Mobile as the service type.
+37. Open the Mobile phones tab.
+38. Select the {{PLAN_2}} plan tile.
+39. Click Select on the {{DEVICE_2}} device card.
+40. Select the {{DEVICE_2_STORAGE}} storage option.
+41. Select the {{DEVICE_2_COLOUR}} colour option.
+42. Select the {{DEVICE_2_TERM}} payment term.
+43. Select {{DEVICE_2_ADDON}} in Device care.
+44. Click Add to cart.
+45. Wait for New service 2 to be displayed in New services.","- New services shows New service 1 with {{PLAN_1}} and {{DEVICE_1}}.
+- New services shows New service 2 with {{PLAN_2}} and {{DEVICE_2}}."
+"TOM_11","Mobile PLP - Remove service","Validate remove single service action","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Add new service.
+36. Select Mobile as the service type.
+37. Open the Mobile phones tab.
+38. Select the {{PLAN_2}} plan tile.
+39. Click Select on the {{DEVICE_2}} device card.
+40. Select the {{DEVICE_2_STORAGE}} storage option.
+41. Select the {{DEVICE_2_COLOUR}} colour option.
+42. Select the {{DEVICE_2_TERM}} payment term.
+43. Select {{DEVICE_2_ADDON}} in Device care.
+44. Click Add to cart.
+45. Wait for New service 2 to be displayed in New services.
+46. Click Remove service on the New service 2 row.
+47. Click {{REMOVE_CONFIRM_BUTTON}} in the removal confirmation dialog.
+48. Wait for New services to finish refreshing.","- New service 2 is no longer shown in New services.
+- New service 1 with {{PLAN_1}} and {{DEVICE_1}} remains in New services."
+"TOM_12","Mobile PLP - Remove all new services","Validate Remove all new services bulk action","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Add new service.
+36. Select Mobile as the service type.
+37. Open the Mobile phones tab.
+38. Select the {{PLAN_2}} plan tile.
+39. Click Select on the {{DEVICE_2}} device card.
+40. Select the {{DEVICE_2_STORAGE}} storage option.
+41. Select the {{DEVICE_2_COLOUR}} colour option.
+42. Select the {{DEVICE_2_TERM}} payment term.
+43. Select {{DEVICE_2_ADDON}} in Device care.
+44. Click Add to cart.
+45. Wait for New service 2 to be displayed in New services.
+46. Click Remove all new services.
+47. Click {{REMOVE_CONFIRM_BUTTON}} in the removal confirmation dialog.
+48. Wait for New services to finish refreshing.","- New services shows ""No new services added"".
+- Existing services still lists {{EXISTING_POSTPAY_MSISDN}}."
+"TOM_13","Mobile PLP - Clear selection in listing","Validate Clear selection resets selected cards and plans","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{PLAN_1}} plan tile.
+29. Click Clear selection.","- {{DEVICE_1}} and {{PLAN_1}} show Selected before Clear selection.
+- After Clear selection, neither {{DEVICE_1}} nor {{PLAN_1}} shows Selected.
+- New services is unchanged."
+"TOM_14","Mobile PLP - Same as coverage check disabled","Validate Same as coverage check is disabled before valid coverage context","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.","- Same as coverage check is disabled when a service qualification check has not been performed (HLD)."
+"TOM_15","Mobile PLP - Same as coverage check enabled","Validate Same as coverage check populates shipping fields","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Tick the Same as coverage check checkbox.","- Suburb, postcode, and state are populated from the coverage-check address (HLD).
+- The Same as coverage check checkbox is ticked."
+"TOM_16","Mobile PLP - Search device","Validate search filters device cards correctly","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{SEARCH_KEYWORD}} in Search.
+28. Click Search.","- {{SEARCH_KEYWORD}} remains entered in Search.
+- Device stock status is refreshed for the searched device (HLD RTSA refresh trigger)."
+"TOM_17","Mobile PLP - Sort by Most popular","Validate Most popular sort applies without navigation loss","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Sort by drop-down.
+28. Select Most Popular.","- Sort by shows Most Popular.
+- The Mobile phones tab remains selected."
+"TOM_18","Mobile PLP - Sort by price high","Validate Price High sorting option behavior","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Sort by drop-down.
+28. Select Price (High).","- Sort by shows Price (High).
+- The Mobile phones tab remains selected."
+"TOM_19","Mobile PLP - Sort by price low","Validate Price Low sorting option behavior","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Sort by drop-down.
+28. Select Price (Low).","- Sort by shows Price (Low).
+- The Mobile phones tab remains selected."
+"TOM_20","Mobile PLP - Filter by brand","Validate brand filter options and reset","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Filter by brand drop-down.
+28. Select the {{BRAND_FILTER}} option.","- Filter by brand lists Apple, Samsung, Google, and Other.
+- Filter by brand shows {{BRAND_FILTER}} selected.
+- The Mobile phones tab remains selected."
+"TOM_21","Mobile PLP - Check store stock entry","Validate Check store stock option appears for selectable items","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Click Check store stock on the {{DEVICE_1}} device card.","- Check store stock is shown on the {{DEVICE_1}} device card.
+- The store-stock check uses the selected {{DEVICE_1}} and the entered postcode (HLD)."
+"TOM_22","Mobile PLP - Stock state In Stock","Validate In Stock visual state and add flow","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.","- Each displayed mobile device card shows its returned stock status, including In stock where returned (HLD)."
+"TOM_23","Mobile PLP - Stock state warning path","Validate non-success stock states and warning presentation","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.
+29. Enter {{SKU_LOW_STOCK}} in Search.
+30. Click Search.
+31. Enter {{SKU_BACKORDER}} in Search.
+32. Click Search.
+33. Enter {{SKU_NON_ORDERABLE}} in Search.
+34. Click Search.","- The listing displays the returned Low Stock, Back-order, and Out of Stock states for the specified device cards."
+"TOM_24","Mobile PLP - RTSA technical error","Validate RTSA technical error handling message","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.
+29. Enter {{SKU_RTSA_ERROR}} in Search.
+30. Click Search.","- Message shown: ""Stock availability and/or Estimated Shipment Date (ESD) check failed. Please check stock and/or ESD manually and raise a Siebel Support ticket if you continue to receive this error."""
+"TOM_25","Mobile PLP - Plans panel default","Validate plans panel content and entitlements","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.","- Plan cards show Plan name, Contract type, National calls, National SMS, IDD Zone 1, IDD Zone 2, Critical information summary, and Rates and charges."
+"TOM_26","Mobile PLP - Plan links open","Validate Critical information summary and Rates and charges redirection","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Critical information summary on the {{PLAN_1}} plan card.
+28. Navigate back.
+29. Click Rates and charges on the {{PLAN_1}} plan card.","- Critical information summary and Rates and charges are clickable on the {{PLAN_1}} plan card."
+"TOM_27","Mobile PLP - Quote max service limit","Validate maximum 10 services per quote guardrail","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Select the {{PLAN_1}} plan tile.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Click Add to cart.
+29. Wait for New service 1 to be displayed in New services.
+30. Click Add new service.
+31. Select Mobile as the service type.
+32. Select the {{PLAN_1}} plan tile.
+33. Click Select on the {{DEVICE_1}} device card.
+34. Click Add to cart.
+35. Wait for New service 2 to be displayed in New services.
+36. Click Add new service.
+37. Select Mobile as the service type.
+38. Select the {{PLAN_1}} plan tile.
+39. Click Select on the {{DEVICE_1}} device card.
+40. Click Add to cart.
+41. Wait for New service 3 to be displayed in New services.
+42. Click Add new service.
+43. Select Mobile as the service type.
+44. Select the {{PLAN_1}} plan tile.
+45. Click Select on the {{DEVICE_1}} device card.
+46. Click Add to cart.
+47. Wait for New service 4 to be displayed in New services.
+48. Click Add new service.
+49. Select Mobile as the service type.
+50. Select the {{PLAN_1}} plan tile.
+51. Click Select on the {{DEVICE_1}} device card.
+52. Click Add to cart.
+53. Wait for New service 5 to be displayed in New services.
+54. Click Add new service.
+55. Select Mobile as the service type.
+56. Select the {{PLAN_1}} plan tile.
+57. Click Select on the {{DEVICE_1}} device card.
+58. Click Add to cart.
+59. Wait for New service 6 to be displayed in New services.
+60. Click Add new service.
+61. Select Mobile as the service type.
+62. Select the {{PLAN_1}} plan tile.
+63. Click Select on the {{DEVICE_1}} device card.
+64. Click Add to cart.
+65. Wait for New service 7 to be displayed in New services.
+66. Click Add new service.
+67. Select Mobile as the service type.
+68. Select the {{PLAN_1}} plan tile.
+69. Click Select on the {{DEVICE_1}} device card.
+70. Click Add to cart.
+71. Wait for New service 8 to be displayed in New services.
+72. Click Add new service.
+73. Select Mobile as the service type.
+74. Select the {{PLAN_1}} plan tile.
+75. Click Select on the {{DEVICE_1}} device card.
+76. Click Add to cart.
+77. Wait for New service 9 to be displayed in New services.
+78. Click Add new service.
+79. Select Mobile as the service type.
+80. Select the {{PLAN_1}} plan tile.
+81. Click Select on the {{DEVICE_1}} device card.
+82. Click Add to cart.
+83. Wait for New service 10 to be displayed in New services.
+84. Click Add new service.
+85. Select Mobile as the service type.
+86. Select the {{PLAN_1}} plan tile.
+87. Click Select on the {{DEVICE_1}} device card.
+88. Click Add to cart.","- Message shown: ""Adding more than 10 services into a quote is not allowed.""
+- New services shows New service 1 to New service 10 only."
+"TOM_28","Mobile PLP - Purchase and offer details open","Validate purchase and offer details modal content","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click View purchase & offer details.","- Purchase & offer details is shown over the Sales calculator with the Gaining / Losing offers and Cost information tabs.
+- Account level products and Existing services are shown, including {{EXISTING_POSTPAY_MSISDN}} with its service status.
+- Message shown: ""Offer impacts are highlighted in yellow.""
+- Close is shown."
+"TOM_29","Mobile PLP - Purchase and offer details close","Validate close action returns to same Mobile PLP context","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click View purchase & offer details.
+36. Click Close.","- The Purchase & offer details panel is closed.
+- The Sales calculator page is shown with Existing services unchanged."
+"TOM_30","Mobile PLP - Bundle calculation default","Validate Calculate Bundle & Save action default flow","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Calculate Bundle & Save.
+36. Wait for the message ""Bundle and save calculation is completed."" to be displayed.","- One bundle-and-save result is shown: ""Bundle and save calculation is completed."" or ""The items in your cart are not eligible for bundle and save.""
+- New service 1 remains in New services."
+"TOM_31","Mobile PLP - Bundle calculation completed note","Validate explicit calculation completed note and state persistence","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Calculate Bundle & Save.
+36. Wait for the message ""Bundle and save calculation is completed."" to be displayed.
+37. Open the Wearables tab.
+38. Open the Mobile phones tab.","- Message shown: ""Bundle and save calculation is completed.""
+- New service 1 remains in New services after switching tabs."
+"TOM_32","Mobile PLP - Bundle not eligible note","Validate non-eligible bundle note","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Select the {{PLAN_NON_BUNDLE}} plan tile.
+27. Click Select on the {{DEVICE_NON_BUNDLE}} device card.
+28. Select the {{DEVICE_NON_BUNDLE_STORAGE}} storage option.
+29. Select the {{DEVICE_NON_BUNDLE_TERM}} payment term.
+30. Click Add to cart.
+31. Wait for New service 1 to be displayed in New services.
+32. Click Calculate Bundle & Save.","- Message shown: ""The items in your cart are not eligible for bundle and save."""
+"TOM_33","Mobile PLP - Values not updated popup","Validate pricing stale popup before Create quote/Create order","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Select the {{PLAN_1}} plan tile.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{DEVICE_1_STORAGE_ALT}} storage option.
+29. Click Update cart.
+30. Wait for the message ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue."" to be displayed.
+31. Click Create quote.","- Message shown: ""Values not updated. Some items in your cart need final values to be calculated before proceeding. Please click Calculate Bundle & Save to update pricing and proceed.""
+- The Sales calculator page remains displayed."
+"TOM_34","Mobile PLP - Values popup proceed via recalc","Validate recalculation path from blocking popup","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Select the {{PLAN_1}} plan tile.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{DEVICE_1_STORAGE_ALT}} storage option.
+29. Click Update cart.
+30. Wait for the message ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue."" to be displayed.
+31. Click Create quote.
+32. Click Calculate Bundle & Save.
+33. Wait for the message ""Bundle and save calculation is completed."" to be displayed.
+34. Click Create quote.","- Message shown: ""Values not updated. Some items in your cart need final values to be calculated before proceeding. Please click Calculate Bundle & Save to update pricing and proceed."" after the first Create quote.
+- Message shown: ""Bundle and save calculation is completed.""
+- Values not updated is not shown after the second Create quote."
+"TOM_35","Mobile PLP - Edit service entry","Validate service edit entry and context labeling","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.","- The header shows Edit service and identifies {{EXISTING_POSTPAY_MSISDN}} and its plan.
+- Cancel editing is shown.
+- Existing services marks {{EXISTING_POSTPAY_MSISDN}} as Currently editing; other existing services show Unchanged.
+- Show current mobiles, Show current plan, and Update cart are shown."
+"TOM_36","Mobile PLP - Cancel editing","Validate cancel editing path returns safely without unintended updates","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Click Cancel editing.","- The Edit service header is no longer shown.
+- The {{EXISTING_POSTPAY_MSISDN}} row in Existing services is not marked Edited."
+"TOM_37","Mobile PLP - Create quote action","Validate Create quote action availability and redirection","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Open the Accessories tab.
+34. Click Select on the {{ACCESSORY_1}} accessory card.
+35. Open the Wearables tab.
+36. Click Select on the {{WEARABLE_1}} wearable card.
+37. Click Add to cart.
+38. Wait for New service 1 to be displayed in New services.
+39. Click Calculate Bundle & Save.
+40. Wait for the message ""Bundle and save calculation is completed."" to be displayed.
+41. Click View purchase & offer details.
+42. Wait for the Purchase & offer details panel to finish loading.
+43. Click Close.
+44. Click Create quote.
+45. Wait for the Quote and Summary page to finish loading.","- Message shown: ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue.""
+- New services shows New service 1 with {{PLAN_1}} and {{DEVICE_1}}.
+- Message shown: ""Bundle and save calculation is completed.""
+- Purchase & offer details shows Existing services for {{EXISTING_POSTPAY_MSISDN}} and New services with recurring cost, one-time cost, and total one-time charges.
+- Message shown: ""Offer impacts are highlighted in yellow.""
+- The Quote and Summary page is displayed after Create quote (Existing Customer instruction step 14)."
+"TOM_38","Mobile PLP - Create order action","Validate Create order action availability and redirection","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Open the Accessories tab.
+34. Click Select on the {{ACCESSORY_1}} accessory card.
+35. Open the Wearables tab.
+36. Click Select on the {{WEARABLE_1}} wearable card.
+37. Click Add to cart.
+38. Wait for New service 1 to be displayed in New services.
+39. Click Calculate Bundle & Save.
+40. Wait for the message ""Bundle and save calculation is completed."" to be displayed.
+41. Click View purchase & offer details.
+42. Wait for the Purchase & offer details panel to finish loading.
+43. Click Close.
+44. Click Create quote.
+45. Wait for the Quote and Summary page to finish loading.
+46. Click Create order.
+47. Wait for the page displayed after Create order to finish loading.","- Message shown: ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue.""
+- New services shows New service 1 with {{PLAN_1}} and {{DEVICE_1}}.
+- Message shown: ""Bundle and save calculation is completed.""
+- Purchase & offer details shows Existing services for {{EXISTING_POSTPAY_MSISDN}} and New services with recurring cost, one-time cost, and total one-time charges.
+- Message shown: ""Offer impacts are highlighted in yellow.""
+- The Quote and Summary page is displayed after Create quote (Existing Customer instruction step 14).
+- Create order is clickable on the Quote and Summary page.
+- The page shown after Create order is recorded; its expected content is pending source clarification."
+"TOM_39","Mobile PLP - Save quote and exit","Validate Save quote and exit redirection and resume readiness","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Select the {{DEVICE_1_STORAGE}} storage option.
+30. Select the {{DEVICE_1_COLOUR}} colour option.
+31. Select the {{DEVICE_1_TERM}} payment term.
+32. Select {{DEVICE_1_ADDON}} in Device care.
+33. Click Add to cart.
+34. Wait for New service 1 to be displayed in New services.
+35. Click Calculate Bundle & Save.
+36. Wait for the message ""Bundle and save calculation is completed."" to be displayed.
+37. Click Save quote and exit.","- Save quote and exit is accepted from the Sales calculator page.
+- The page shown after Save quote and exit is recorded; the destination is pending source clarification."
+"TOM_40","Mobile PLP - Tablets and MBB tab","Validate Tablets & MBB tab end-to-end selection flow","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Tablets & MBB tab.","- The Tablets & MBB tab is selected.
+- Tablets & MBB lists products for MBB plans (HLD)."
+"TOM_41","Mobile PLP - Tablets and MBB selected state","Validate selected state transitions in Tablets & MBB tab","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Tablets & MBB tab.
+27. Select the {{TABLET_PLAN_1}} plan tile.
+28. Click Select on the {{TABLET_1}} device card.
+29. Click Clear selection.","- {{TABLET_PLAN_1}} and {{TABLET_1}} show Selected before Clear selection.
+- After Clear selection, neither shows Selected."
+"TOM_42","Mobile PLP - Bundles tab","Validate Bundles tab list and select behavior","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Bundles tab.","- The Bundles tab is selected and its listing is displayed."
+"TOM_43","Mobile PLP - Bundles deselect/reset","Validate clearing bundle selection","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Bundles tab.
+27. Click Select on the {{BUNDLE_1}} bundle card.
+28. Click Clear selection.","- {{BUNDLE_1}} shows Selected before Clear selection.
+- After Clear selection, {{BUNDLE_1}} no longer shows Selected."
+"TOM_44","Mobile PLP - Wearables tab listing","Validate wearables listing, controls, and attributes","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Wearables tab.","- The Wearables tab is selected and its listing is displayed."
+"TOM_45","Mobile PLP - Wearables max boundary","Validate boundary where more than five wearables are blocked","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Click Select on the {{WEARABLE_2}} wearable card.
+29. Click Select on the {{WEARABLE_3}} wearable card.
+30. Click Select on the {{WEARABLE_4}} wearable card.
+31. Click Select on the {{WEARABLE_5}} wearable card.
+32. Click Select on the {{WEARABLE_6}} wearable card.
+33. Click Update cart.","- Message shown: ""Maximum of 5 wearables only allowed. Please select less wearables."" (HLD limit: five wearables per service).
+- Cart updated is not shown."
+"TOM_46","Mobile PLP - Accessories tab listing","Validate accessories listing and APP payment term controls","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Accessories tab.","- The Accessories tab is selected and its listing is displayed."
+"TOM_47","Mobile PLP - Accessories max boundary","Validate boundary where more than ten accessories are blocked","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Accessories tab.
+27. Click Select on the {{ACCESSORY_1}} accessory card.
+28. Click Select on the {{ACCESSORY_2}} accessory card.
+29. Click Select on the {{ACCESSORY_3}} accessory card.
+30. Click Select on the {{ACCESSORY_4}} accessory card.
+31. Click Select on the {{ACCESSORY_5}} accessory card.
+32. Click Select on the {{ACCESSORY_6}} accessory card.
+33. Click Select on the {{ACCESSORY_7}} accessory card.
+34. Click Select on the {{ACCESSORY_8}} accessory card.
+35. Click Select on the {{ACCESSORY_9}} accessory card.
+36. Click Select on the {{ACCESSORY_10}} accessory card.
+37. Click Select on the {{ACCESSORY_11}} accessory card.
+38. Click Update cart.","- Message shown: ""Please select less Accessories and refer the customer to a store to purchase any additional accessories outright."" (HLD limit: ten accessories per service).
+- Cart updated is not shown."
+"TOM_48","Mobile PLP - Accessories delivery postcode","Validate accessory delivery estimate lookup and persistence","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Accessories tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.","- {{DELIVERY_POSTCODE}} remains entered in Check delivery estimate."
+"TOM_49","Mobile PLP - Correct page redirection from tabs","Validate every tab action keeps user in Mobile PLP journey","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Tablets & MBB tab.
+27. Open the Bundles tab.
+28. Open the Wearables tab.
+29. Open the Accessories tab.
+30. Open the Mobile phones tab.","- Each category tab opens when clicked and is shown as selected.
+- The Mobile phones tab is selected at the end."
+"TOM_50","Mobile PLP - Footer action persistence","Validate footer actions are always present across Mobile PLP tabs","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Tablets & MBB tab.
+28. Open the Bundles tab.
+29. Open the Wearables tab.
+30. Open the Accessories tab.
+31. Open the Mobile phones tab.","- The price summary shows Calculate Bundle & Save, View purchase & offer details, Create quote, and Create order after returning to the Mobile phones tab."
+"TOM_51","Mobile PLP - SIM Only quantity guardrail","Validate SIM Only quantity greater than 1 blocks device selection","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_SIMO}} plan tile.
+28. Click + on the {{PLAN_SIMO}} quantity control.
+29. Click Select on the {{DEVICE_1}} device card.
+30. Click - on the {{PLAN_SIMO}} quantity control.
+31. Click Select on the {{DEVICE_1}} device card.","- With {{PLAN_SIMO}} quantity greater than one, {{DEVICE_1}} cannot be selected (HLD).
+- With {{PLAN_SIMO}} quantity reduced to one, the {{DEVICE_1}} selection outcome is recorded."
+"TOM_52","Mobile PLP - Plan-first compatible device set","Validate plan-first selection shows only compatible devices","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.","- The {{PLAN_1}} plan tile shows Selected.
+- The device list refreshes to devices compatible with {{PLAN_1}} (HLD)."
+"TOM_53","Mobile PLP - Incompatible device block","Validate incompatible devices are not selectable after plan-first filtering","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Click Select on the {{DEVICE_INCOMPATIBLE_WITH_PLAN_1}} device card.","- After selecting {{PLAN_1}}, the device list refreshes to devices compatible with {{PLAN_1}} (HLD).
+- {{DEVICE_INCOMPATIBLE_WITH_PLAN_1}} does not show Selected together with {{PLAN_1}}."
+"TOM_54","Mobile PLP - RTSA re-trigger storage change","Validate RTSA API re-triggers when device storage changes","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{DEVICE_1_STORAGE}} storage option.
+29. Select the {{DEVICE_1_STORAGE_ALT}} storage option.","- Stock status for {{DEVICE_1}} is refreshed after the storage changes to {{DEVICE_1_STORAGE_ALT}} (HLD)."
+"TOM_55","Mobile PLP - RTSA re-trigger colour change","Validate RTSA API re-triggers when device colour changes","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{DEVICE_1_COLOUR}} colour option.
+29. Select the {{DEVICE_1_COLOUR_ALT}} colour option.","- Stock status for {{DEVICE_1}} is refreshed after the colour changes to {{DEVICE_1_COLOUR_ALT}} (HLD)."
+"TOM_56","Mobile PLP - RTSA re-trigger device change","Validate RTSA API re-triggers when device changes via selection/search","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Enter {{DEVICE_2}} in Search.
+29. Click Search.","- Stock status for {{DEVICE_2}} is refreshed after the search (HLD)."
+"TOM_57","Mobile PLP - Wearable RTSA re-trigger colour","Validate wearable RTSA re-triggers on colour change","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Select the {{WEARABLE_1_COLOUR_ALT}} colour option.","- {{WEARABLE_1}} shows {{WEARABLE_1_COLOUR_ALT}} selected."
+"TOM_58","Mobile PLP - Wearable RTSA re-trigger case size","Validate wearable RTSA re-triggers on case size change","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Select the {{WEARABLE_1_CASE_SIZE_ALT}} case size option.","- {{WEARABLE_1}} shows {{WEARABLE_1_CASE_SIZE_ALT}} selected."
+"TOM_59","Mobile PLP - Wearable RTSA re-trigger band","Validate wearable RTSA re-triggers on band change","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Select the {{WEARABLE_1_BAND_ALT}} band option.","- {{WEARABLE_1}} shows {{WEARABLE_1_BAND_ALT}} selected."
+"TOM_60","Mobile PLP - Wearable RTSA re-trigger band size","Validate wearable RTSA re-triggers on band size change","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Select the {{WEARABLE_1_BAND_SIZE_ALT}} band size option.","- {{WEARABLE_1}} shows {{WEARABLE_1_BAND_SIZE_ALT}} selected."
+"TOM_61","Mobile PLP - Dedicated stock status Low Stock","Validate Low Stock state rendering and behavior","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.
+29. Enter {{SKU_LOW_STOCK}} in Search.
+30. Click Search.","- The {{SKU_LOW_STOCK}} device card shows Low Stock."
+"TOM_62","Mobile PLP - Dedicated stock status Back-order","Validate Back-order message and replenishment date rendering","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.
+29. Enter {{SKU_BACKORDER}} in Search.
+30. Click Search.","- The {{SKU_BACKORDER}} device card shows Back-order and its replenishment date."
+"TOM_63","Mobile PLP - Dedicated stock status Non-Orderable","Validate Non-Orderable maps to Out of Stock and blocks invalid choice","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Enter {{DELIVERY_POSTCODE}} in Check delivery estimate.
+28. Click Search.
+29. Enter {{SKU_NON_ORDERABLE}} in Search.
+30. Click Search.","- The {{SKU_NON_ORDERABLE}} device card shows Out of Stock."
+"TOM_64","Mobile PLP - Check store stock selection gate","Validate Check store stock is blocked before device select and enabled after select","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Check store stock on the {{DEVICE_1}} device card.
+28. Click Select on the {{DEVICE_1}} device card.
+29. Click Check store stock on the {{DEVICE_1}} device card.","- A store-stock check requires a selected device; it uses the selected {{DEVICE_1}} and postcode (HLD)."
+"TOM_65","Mobile PLP - Pagination selection persistence","Validate selected device/plan state persists during pagination navigation","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Click Select on the {{DEVICE_1}} device card.
+28. Select the {{PLAN_1}} plan tile.
+29. Click the next arrow on the device carousel.
+30. Click the previous arrow on the device carousel.","- Pagination shows the item range and total count after each carousel move."
+"TOM_66","Mobile PLP - Filter persistence across pagination","Validate brand filter persists during pagination and back navigation","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Open the Filter by brand drop-down.
+28. Select the {{BRAND_FILTER}} option.
+29. Click the next arrow on the device carousel.
+30. Click the previous arrow on the device carousel.","- Filter by brand shows {{BRAND_FILTER}} selected.
+- Pagination shows the item range and total count after each carousel move."
+"TOM_67","Mobile PLP - Multiple plan selection to separate services","Validate multiple selected plans create separate services on Add to cart","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Select the {{PLAN_2}} plan tile.
+29. Click Add to cart.","- The outcome of selecting {{PLAN_1}} and {{PLAN_2}} before Add to cart is recorded."
+"TOM_68","Mobile PLP - Wearables prerequisite validation","Validate wearables selection is blocked until device/plan prerequisite is met","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.","- The outcome of selecting {{WEARABLE_1}} with no device or rate plan selected is recorded."
+"TOM_69","Mobile PLP - Accessories prerequisite validation","Validate accessories selection is blocked until device/plan prerequisite is met","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Add new service.
+24. Select Mobile as the service type.
+25. Wait for the Add new service page to finish loading.
+26. Open the Accessories tab.
+27. Click Select on the {{ACCESSORY_1}} accessory card.","- The outcome of selecting {{ACCESSORY_1}} with no device or rate plan selected is recorded."
+"TOM_70","Mobile PLP - Device care prerequisite validation","Validate device care cannot be selected before a device is selected","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Mobile phones tab.
+27. Select the {{PLAN_1}} plan tile.
+28. Select {{DEVICE_1_ADDON}} in Device care.","- The outcome of selecting {{DEVICE_1_ADDON}} in Device care before a device is selected is recorded."
+"TOM_71","Mobile PLP - Save and Resume full persistence","Validate Save Quote and Resume Quote persist all Mobile PLP selections","1. Open {{ENV_URL}}.
+2. Enter {{ENV_USERNAME}} in User ID.
+3. Enter {{ENV_PASSWORD}} in Password.
+4. Click Login.
+5. Open the {{MSISDN_SEARCH_VIEW}} view.
+6. Enter {{EXISTING_POSTPAY_MSISDN}} in the MSISDN search field.
+7. Click the {{EXISTING_POSTPAY_MSISDN}} MSISDN link.
+8. Click Sales Calculator in the Asset section.
+9. Select {{EXISTING_BILLING_ACCOUNT}} in the Billing Account list.
+10. Click Launch Sales Calculator.
+11. Wait for the Coverage check results to finish loading.
+12. Read the Primary Address field under Address Information.
+13. If Primary Address shows {{EXISTING_PRIMARY_ADDRESS}}, go to step 21; otherwise continue with step 14.
+14. Click Edit beside Address Information.
+15. Wait for the Address Information edit fields to be displayed.
+16. Click Change Address.
+17. Enter {{ADDRESS_SEARCH}} in the PSMA Address search field.
+18. Select {{ADDRESS_RESULT_TEXT}} from the PSMA address suggestions.
+19. Click Save.
+20. Wait for Primary Address to show the saved {{ADDRESS_SEARCH}} address.
+21. Click Next.
+22. Wait for the Sales calculator page to finish loading.
+23. Click Edit on the {{EXISTING_POSTPAY_MSISDN}} row in Existing services.
+24. Select Mobile in What service type was selected for editing?
+25. Wait for the Edit service page to finish loading.
+26. Open the Wearables tab.
+27. Click Select on the {{WEARABLE_1}} wearable card.
+28. Open the Accessories tab.
+29. Click Select on the {{ACCESSORY_1}} accessory card.
+30. Click Update cart.
+31. Wait for the message ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue."" to be displayed.
+32. Click Save quote and exit.","- Message shown: ""Cart updated. Changes have been made to your order successfully. Select a new item below, edit another service or click Create quote or Create order to continue.""
+- Save quote and exit is accepted after Update cart."

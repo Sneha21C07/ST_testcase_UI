@@ -1,0 +1,468 @@
+{
+  "page": "Lead capture (new customer)",
+  "units": "px",
+  "elements": [
+    {
+      "element": "Lead capture (new customer)",
+      "width": 1366.0,
+      "height": 768.0,
+      "layout": {
+        "mode": "VERTICAL",
+        "wrap": "NO_WRAP",
+        "primaryAxisSizingMode": "FIXED",
+        "counterAxisSizingMode": "FIXED"
+      },
+      "background": [
+        {
+          "type": "SOLID",
+          "color": "#F0F2F5"
+        }
+      ],
+      "elements": [
+        {
+          "element": "Main",
+          "width": 1366.0,
+          "height": 272.0,
+          "layout": {
+            "mode": "VERTICAL",
+            "wrap": "NO_WRAP",
+            "counterAxisSizingMode": "FIXED"
+          },
+          "padding": {
+            "top": 24.0,
+            "right": 24.0,
+            "bottom": 24.0,
+            "left": 24.0
+          },
+          "spacing": {
+            "itemSpacing": 12.0
+          },
+          "elements": [
+            {
+              "element": "Lead capture",
+              "width": 1318.0,
+              "height": 224.0,
+              "layout": {
+                "mode": "VERTICAL",
+                "wrap": "NO_WRAP",
+                "counterAxisSizingMode": "FIXED"
+              },
+              "padding": {
+                "top": 20.0,
+                "right": 20.0,
+                "bottom": 20.0,
+                "left": 20.0
+              },
+              "spacing": {
+                "itemSpacing": 16.0
+              },
+              "cornerRadius": 4.0,
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "color": "#00000014",
+                  "radius": 12.0,
+                  "offset": {
+                    "x": 0.0,
+                    "y": 2.0
+                  }
+                }
+              ],
+              "background": [
+                {
+                  "type": "SOLID",
+                  "color": "#FFFFFF"
+                }
+              ],
+              "elements": [
+                {
+                  "element": "Enter new customer details",
+                  "width": 290.0,
+                  "height": 32.0,
+                  "text": "Enter new customer details",
+                  "typography": {
+                    "fontFamily": "Arial",
+                    "fontPostScriptName": "ArialMT",
+                    "fontSize": 24.0,
+                    "fontWeight": 400,
+                    "lineHeightPx": 32.0,
+                    "lineHeightPercent": 115.95187377929688,
+                    "lineHeightUnit": "PIXELS",
+                    "letterSpacing": 0.0,
+                    "color": "#002244",
+                    "textAlignHorizontal": "LEFT",
+                    "textAlignVertical": "TOP"
+                  }
+                },
+                {
+                  "element": "3 column form",
+                  "width": 1278.0,
+                  "height": 84.0,
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "wrap": "NO_WRAP",
+                    "primaryAxisSizingMode": "FIXED"
+                  },
+                  "spacing": {
+                    "itemSpacing": 16.0
+                  },
+                  "elements": [
+                    {
+                      "element": "Column",
+                      "width": 415.3333435058594,
+                      "height": 84.0,
+                      "layout": {
+                        "mode": "VERTICAL",
+                        "wrap": "NO_WRAP",
+                        "counterAxisSizingMode": "FIXED"
+                      },
+                      "spacing": {
+                        "itemSpacing": 12.0
+                      },
+                      "elements": [
+                        {
+                          "element": "Form item / Horizontal",
+                          "width": 415.3299865722656,
+                          "height": 36.0,
+                          "layout": {
+                            "mode": "HORIZONTAL",
+                            "wrap": "NO_WRAP",
+                            "primaryAxisSizingMode": "FIXED"
+                          },
+                          "elements": [
+                            {
+                              "element": ".Input / Item / Label Horizontal",
+                              "width": 95.0,
+                              "height": 36.0,
+                              "layout": {
+                                "mode": "HORIZONTAL",
+                                "wrap": "NO_WRAP",
+                                "counterAxisAlign": "CENTER"
+                              },
+                              "padding": {
+                                "top": 8.0,
+                                "right": 8.0,
+                                "bottom": 8.0
+                              },
+                              "spacing": {
+                                "itemSpacing": 4.0
+                              },
+                              "elements": [
+                                {
+                                  "element": "*",
+                                  "width": 7.0,
+                                  "height": 20.0,
+                                  "text": "*",
+                                  "typography": {
+                                    "fontFamily": "Arial",
+                                    "fontPostScriptName": "ArialMT",
+                                    "fontSize": 16.0,
+                                    "fontWeight": 400,
+                                    "lineHeightPx": 20.0,
+                                    "lineHeightPercent": 108.70488739013672,
+                                    "lineHeightUnit": "PIXELS",
+                                    "letterSpacing": 0.0,
+                                    "color": "#CE0000",
+                                    "textAlignHorizontal": "LEFT",
+                                    "textAlignVertical": "TOP"
+                                  }
+                                },
+                                {
+                                  "element": "Input Label",
+                                  "width": 76.0,
+                                  "height": 20.0,
+                                  "text": "First name",
+                                  "typography": {
+                                    "fontFamily": "Arial",
+                                    "fontPostScriptName": "ArialMT",
+                                    "fontSize": 16.0,
+                                    "fontWeight": 400,
+                                    "lineHeightPx": 20.0,
+                                    "lineHeightPercent": 108.70488739013672,
+                                    "lineHeightUnit": "PIXELS",
+                                    "letterSpacing": 0.0,
+                                    "color": "#002244",
+                                    "textAlignHorizontal": "LEFT",
+                                    "textAlignVertical": "TOP"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "element": "Input wrapper",
+                              "width": 320.3299865722656,
+                              "height": 36.0,
+                              "layout": {
+                                "mode": "VERTICAL",
+                                "wrap": "NO_WRAP",
+                                "primaryAxisAlign": "CENTER",
+                                "counterAxisSizingMode": "FIXED"
+                              },
+                              "elements": [
+                                {
+                                  "element": "Input / Basic",
+                                  "width": 320.3299865722656,
+                                  "height": 36.0,
+                                  "layout": {
+                                    "mode": "HORIZONTAL",
+                                    "wrap": "NO_WRAP",
+                                    "counterAxisAlign": "CENTER",
+                                    "primaryAxisSizingMode": "FIXED"
+                                  },
+                                  "padding": {
+                                    "top": 8.0,
+                                    "right": 12.0,
+                                    "bottom": 8.0,
+                                    "left": 12.0
+                                  },
+                                  "spacing": {
+                                    "itemSpacing": 8.0
+                                  },
+                                  "cornerRadius": 4.0,
+                                  "border": {
+                                    "weight": 1.0,
+                                    "strokes": [
+                                      {
+                                        "type": "SOLID",
+                                        "color": "#A3A3AD"
+                                      }
+                                    ]
+                                  },
+                                  "background": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#FFFFFF"
+                                    }
+                                  ],
+                                  "elements": [
+                                    {
+                                      "element": "Input placeholder",
+                                      "width": 296.3299865722656,
+                                      "height": 20.0,
+                                      "text": "",
+                                      "typography": {
+                                        "fontFamily": "Arial",
+                                        "fontPostScriptName": "ArialMT",
+                                        "fontSize": 16.0,
+                                        "fontWeight": 400,
+                                        "lineHeightPx": 20.0,
+                                        "lineHeightPercent": 108.70488739013672,
+                                        "lineHeightUnit": "PIXELS",
+                                        "letterSpacing": 0.0,
+                                        "color": "#A3A3AD",
+                                        "textAlignHorizontal": "LEFT",
+                                        "textAlignVertical": "TOP"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "element": "Form item / Horizontal",
+                          "width": 415.3299865722656,
+                          "height": 36.0,
+                          "layout": {
+                            "mode": "HORIZONTAL",
+                            "wrap": "NO_WRAP",
+                            "primaryAxisSizingMode": "FIXED"
+                          },
+                          "spacing": {
+                            "itemSpacing": 12.0
+                          },
+                          "elements": [
+                            {
+                              "element": ".Input / Item / Label Horizontal",
+                              "width": 83.0,
+                              "height": 36.0,
+                              "layout": {
+                                "mode": "HORIZONTAL",
+                                "wrap": "NO_WRAP",
+                                "counterAxisAlign": "CENTER"
+                              },
+                              "padding": {
+                                "top": 8.0,
+                                "right": 8.0,
+                                "bottom": 8.0
+                              },
+                              "spacing": {
+                                "itemSpacing": 4.0
+                              },
+                              "elements": [
+                                {
+                                  "element": "Input Label",
+                                  "width": 75.0,
+                                  "height": 20.0,
+                                  "text": "Last name",
+                                  "typography": {
+                                    "fontFamily": "Arial",
+                                    "fontPostScriptName": "ArialMT",
+                                    "fontSize": 16.0,
+                                    "fontWeight": 400,
+                                    "lineHeightPx": 20.0,
+                                    "lineHeightPercent": 108.70488739013672,
+                                    "lineHeightUnit": "PIXELS",
+                                    "letterSpacing": 0.0,
+                                    "color": "#002244",
+                                    "textAlignHorizontal": "LEFT",
+                                    "textAlignVertical": "TOP"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "element": "Input wrapper",
+                              "width": 320.3299865722656,
+                              "height": 36.0,
+                              "layout": {
+                                "mode": "VERTICAL",
+                                "wrap": "NO_WRAP",
+                                "primaryAxisAlign": "CENTER",
+                                "counterAxisSizingMode": "FIXED"
+                              },
+                              "elements": [
+                                {
+                                  "element": "Input / Basic",
+                                  "width": 320.3299865722656,
+                                  "height": 36.0,
+                                  "layout": {
+                                    "mode": "HORIZONTAL",
+                                    "wrap": "NO_WRAP",
+                                    "counterAxisAlign": "CENTER",
+                                    "primaryAxisSizingMode": "FIXED"
+                                  },
+                                  "padding": {
+                                    "top": 8.0,
+                                    "right": 12.0,
+                                    "bottom": 8.0,
+                                    "left": 12.0
+                                  },
+                                  "spacing": {
+                                    "itemSpacing": 8.0
+                                  },
+                                  "cornerRadius": 4.0,
+                                  "border": {
+                                    "weight": 1.0,
+                                    "strokes": [
+                                      {
+                                        "type": "SOLID",
+                                        "color": "#A3A3AD"
+                                      }
+                                    ]
+                                  },
+                                  "background": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#FFFFFF"
+                                    }
+                                  ],
+                                  "elements": [
+                                    {
+                                      "element": "Input placeholder",
+                                      "width": 296.3299865722656,
+                                      "height": 20.0,
+                                      "text": "",
+                                      "typography": {
+                                        "fontFamily": "Arial",
+                                        "fontPostScriptName": "ArialMT",
+                                        "fontSize": 16.0,
+                                        "fontWeight": 400,
+                                        "lineHeightPx": 20.0,
+                                        "lineHeightPercent": 108.70488739013672,
+                                        "lineHeightUnit": "PIXELS",
+                                        "letterSpacing": 0.0,
+                                        "color": "#A3A3AD",
+                                        "textAlignHorizontal": "LEFT",
+                                        "textAlignVertical": "TOP"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "element": "Spacer",
+                      "width": 415.33331298828125,
+                      "height": 84.0
+                    },
+                    {
+                      "element": "Spacer",
+                      "width": 415.33331298828125,
+                      "height": 84.0
+                    }
+                  ]
+                },
+                {
+                  "element": "Button",
+                  "width": 57.0,
+                  "height": 36.0,
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "wrap": "NO_WRAP",
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER"
+                  },
+                  "padding": {
+                    "top": 8.0,
+                    "right": 12.0,
+                    "bottom": 8.0,
+                    "left": 12.0
+                  },
+                  "cornerRadius": 4.0,
+                  "background": [
+                    {
+                      "type": "SOLID",
+                      "color": "#E60000"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "element": "Content",
+                      "width": 33.0,
+                      "height": 20.0,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "wrap": "NO_WRAP",
+                        "counterAxisAlign": "CENTER"
+                      },
+                      "spacing": {
+                        "itemSpacing": 8.0
+                      },
+                      "elements": [
+                        {
+                          "element": "Label",
+                          "width": 33.0,
+                          "height": 20.0,
+                          "text": "Next",
+                          "typography": {
+                            "fontFamily": "Arial",
+                            "fontPostScriptName": "ArialMT",
+                            "fontSize": 16.0,
+                            "fontWeight": 400,
+                            "lineHeightPx": 20.0,
+                            "lineHeightPercent": 108.70488739013672,
+                            "lineHeightUnit": "PIXELS",
+                            "letterSpacing": 0.0,
+                            "color": "#FFFFFF",
+                            "textAlignHorizontal": "LEFT",
+                            "textAlignVertical": "CENTER"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

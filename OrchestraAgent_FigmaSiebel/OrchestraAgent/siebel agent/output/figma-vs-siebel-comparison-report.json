@@ -1,0 +1,1869 @@
+{
+  "generatedAt": "2026-10-31T17:02:49.914482+00:00",
+  "files": {
+    "figma": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+    "siebel": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json"
+  },
+  "summary": {
+    "matchedCount": 5,
+    "unmatchedCount": 82,
+    "missingCount": 66
+  },
+  "matched": [
+    {
+      "section": "*",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "matched",
+      "sourceValue": "element=*; text=*; width=7.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#CE0000",
+      "targetValue": "Visible in page text",
+      "reason": "Matched by label name and no material style differences were detected.",
+      "details": [
+        "Found in Figma and live Siebel capture: *",
+        "Figma node: *"
+      ]
+    },
+    {
+      "section": "Assets",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "matched",
+      "sourceValue": "element=Tab title; text=Assets; width=49.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Visible in page text",
+      "reason": "Matched by label name and no material style differences were detected.",
+      "details": [
+        "Found in Figma and live Siebel capture: Assets",
+        "Figma node: Tab title"
+      ]
+    },
+    {
+      "section": "Enter new customer details",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "matched",
+      "sourceValue": "element=Enter new customer details; text=Enter new customer details; width=290.0; height=32.0; typography.fontSize=24.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Visible in page text",
+      "reason": "Matched by label name and no material style differences were detected.",
+      "details": [
+        "Found in Figma and live Siebel capture: Enter new customer details",
+        "Figma node: Enter new customer details"
+      ]
+    },
+    {
+      "section": "Search",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "matched",
+      "sourceValue": "element=Search; width=352.0; height=36.0",
+      "targetValue": "Visible in page text",
+      "reason": "Matched by label name and no material style differences were detected.",
+      "details": [
+        "Found in Figma and live Siebel capture: Search",
+        "Figma node: Search"
+      ]
+    },
+    {
+      "section": "View",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "matched",
+      "sourceValue": "element=View; text=View; width=31.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Visible in page text",
+      "reason": "Matched by label name and no material style differences were detected.",
+      "details": [
+        "Found in Figma and live Siebel capture: View",
+        "Figma node: View"
+      ]
+    }
+  ],
+  "unmatched": [
+    {
+      "section": "*First name",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Activities",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Activities - Finance",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Advanced Options",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Advanced Options; label=Advanced Options; id=srch_toolbar_option; width=39; height=40; fontSize=17px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 50, 92); color=rgb(0, 50, 92); typography.fontSize=17; typography.fontWeight=400; typography.color=rgb(0, 50, 92)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Agreements",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "AssetsCVP OperationsSales\\Decline InformationActivitiesActivities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=AssetsCVP OperationsSales\\Decline InformationActivitiesActivities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard; label=First Level View Bar; id=j_s_sctrl_tabScreen; width=22; height=42; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(0, 0, 0); color=rgb(0, 0, 0); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 0, 0)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Billing Accounts",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Billing Adjustments",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Bulk Processing",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Cases",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Cases; id=ui-id-229; width=73; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Channel Validation",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Channel Validation; width=134.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Channel Validation; id=ui-id-231; width=161; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 134.0px vs Siebel 161px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 134.0px vs Siebel 161px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "Commercial Offers",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Connection",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Connection; width=82.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Connection; id=ui-id-230; width=109; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 82.0px vs Siebel 109px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 82.0px vs Siebel 109px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "Corporate Account Export",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Customer 360\u00c2\u00b0 View",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Customer Accounts",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Customer Accounts; width=139.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Customer Accounts; id=ui-id-233; width=167; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 139.0px vs Siebel 167px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 139.0px vs Siebel 167px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "Customer Directory",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Customer Overview",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Customer Overview; width=141.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Customer Overview; id=ui-id-228; width=168; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 141.0px vs Siebel 168px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 141.0px vs Siebel 168px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "CVP Operations",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Dashboard",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Data Administration",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Disputes",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Enter new customer details Form Applet:Next",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Next; label=Enter new customer details Form Applet:Next; name=s_1_1_0_0; id=s_1_1_0_0_Ctrl; width=57; height=36; fontSize=16px; backgroundColor=rgb(230, 0, 0); borderColor=rgb(255, 255, 255); color=rgb(255, 255, 255); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(255, 255, 255)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "First Level View Bar",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=AssetsCVP OperationsSales\\Decline InformationActivitiesActivities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard; label=First Level View Bar; id=j_s_sctrl_tabScreen; width=22; height=42; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(0, 0, 0); color=rgb(0, 0, 0); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 0, 0)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "First name",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Input Label; text=First name; width=76.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Harish; label=First name; name=s_1_1_1_0; value=Harish; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(163, 163, 173); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 76.0px vs Siebel 320px; height: Figma 20.0px vs Siebel 37px",
+      "details": [
+        "width: Figma 76.0px vs Siebel 320px",
+        "height: Figma 20.0px vs Siebel 37px"
+      ]
+    },
+    {
+      "section": "Fixed Order Dashboard",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Handset Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Harish",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Harish; label=First name; name=s_1_1_1_0; value=Harish; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(163, 163, 173); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Home",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Home; width=43.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Home; id=ui-id-227; width=71; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 43.0px vs Siebel 71px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 43.0px vs Siebel 71px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "IMEI List",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "j_s_sctrl_tabScreen",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=AssetsCVP OperationsSales\\Decline InformationActivitiesActivities - FinanceAssetsBilling AdjustmentsBulk ProcessingIMEI ListHandset MatrixLogistics MatrixOffer MatrixSales OrderMulti-Site QuotesDashboardDisputesCorporate Account ExportOrdersProduct MatrixQuarantineRecharge CardResource ManagementProspectsQuotesTrouble TicketsData AdministrationPrice MatrixAgreementsMPP Compliance Admin ScreenRewards Offer MatrixUNISIM Blacklist IDsBilling AccountsCommercial OffersNetwork SettingsCustomer DirectoryCustomer 360\u00c2\u00b0 ViewSMS MatrixOrder SMS Status DashboardFixed Order DashboardRing and Collect  Dashboard; label=First Level View Bar; id=j_s_sctrl_tabScreen; width=22; height=42; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(0, 0, 0); color=rgb(0, 0, 0); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 0, 0)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Last name",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Input Label; text=Last name; width=75.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=M; label=Last name; name=s_1_1_2_0; value=M; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(20, 116, 191); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 75.0px vs Siebel 320px; height: Figma 20.0px vs Siebel 37px",
+      "details": [
+        "width: Figma 75.0px vs Siebel 320px",
+        "height: Figma 20.0px vs Siebel 37px"
+      ]
+    },
+    {
+      "section": "Logistics Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "M",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=M; label=Last name; name=s_1_1_2_0; value=M; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(20, 116, 191); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "MPP Compliance Admin Screen",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Multi-Site Quotes",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Network Settings",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Next",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Label; text=Next; width=33.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#FFFFFF",
+      "targetValue": "text=Next; label=Enter new customer details Form Applet:Next; name=s_1_1_0_0; id=s_1_1_0_0_Ctrl; width=57; height=36; fontSize=16px; backgroundColor=rgb(230, 0, 0); borderColor=rgb(255, 255, 255); color=rgb(255, 255, 255); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(255, 255, 255)",
+      "reason": "height: Figma 20.0px vs Siebel 36px",
+      "details": [
+        "height: Figma 20.0px vs Siebel 36px"
+      ]
+    },
+    {
+      "section": "Offer Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Order SMS Status Dashboard",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Orders",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Price Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Product Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Prospects",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Quarantine",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Quotes",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Recharge Card",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Resource Management",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Rewards Offer Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Ring and Collect Dashboard",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "s_1_1_0_0",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Next; label=Enter new customer details Form Applet:Next; name=s_1_1_0_0; id=s_1_1_0_0_Ctrl; width=57; height=36; fontSize=16px; backgroundColor=rgb(230, 0, 0); borderColor=rgb(255, 255, 255); color=rgb(255, 255, 255); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(255, 255, 255)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "s_1_1_0_0_Ctrl",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Next; label=Enter new customer details Form Applet:Next; name=s_1_1_0_0; id=s_1_1_0_0_Ctrl; width=57; height=36; fontSize=16px; backgroundColor=rgb(230, 0, 0); borderColor=rgb(255, 255, 255); color=rgb(255, 255, 255); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(255, 255, 255)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "s_1_1_1_0",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Harish; label=First name; name=s_1_1_1_0; value=Harish; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(163, 163, 173); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "s_1_1_2_0",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=M; label=Last name; name=s_1_1_2_0; value=M; width=320; height=37; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(20, 116, 191); color=rgb(0, 34, 68); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "s_pdq",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "name=s_pdq; width=162; height=36; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(163, 163, 173); color=rgb(0, 0, 0); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(0, 0, 0)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Sales Calculator",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Breadcrumb link; text=Sales calculator; width=99.0; height=20.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#063B68",
+      "targetValue": "text=Sales Calculator; id=ui-id-272; width=153; height=44; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68) rgb(0, 34, 68) rgb(230, 0, 0); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=700; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 99.0px vs Siebel 153px; height: Figma 20.0px vs Siebel 44px",
+      "details": [
+        "width: Figma 99.0px vs Siebel 153px",
+        "height: Figma 20.0px vs Siebel 44px"
+      ]
+    },
+    {
+      "section": "Sales calculator",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Breadcrumb link; text=Sales calculator; width=99.0; height=20.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#063B68",
+      "targetValue": "text=Sales Calculator; id=ui-id-272; width=153; height=44; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68) rgb(0, 34, 68) rgb(230, 0, 0); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=700; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 99.0px vs Siebel 153px; height: Figma 20.0px vs Siebel 44px",
+      "details": [
+        "width: Figma 99.0px vs Siebel 153px",
+        "height: Figma 20.0px vs Siebel 44px"
+      ]
+    },
+    {
+      "section": "Sales calculator:",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Sales Order",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Sales\\Decline Information",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Search all quotes",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Search all quotes; width=109.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Search all quotes; id=ui-id-276; width=110; height=34; fontSize=14px; backgroundColor=rgb(240, 242, 245); borderColor=rgba(0, 0, 0, 0); color=rgb(0, 34, 68); typography.fontSize=14; typography.fontWeight=300; typography.color=rgb(0, 34, 68)",
+      "reason": "height: Figma 16.0px vs Siebel 34px",
+      "details": [
+        "height: Figma 16.0px vs Siebel 34px"
+      ]
+    },
+    {
+      "section": "Search Text Box",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Search Text Box; label=Search Text Box; id=srch_toolbar_text_box; width=162; height=36; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(114, 119, 128); color=rgb(41, 48, 63); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(41, 48, 63)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Service Request",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "element=Tab title; text=Service Request; width=118.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "text=Service Request; id=ui-id-232; width=145; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "width: Figma 118.0px vs Siebel 145px; height: Figma 20.0px vs Siebel 42px",
+      "details": [
+        "width: Figma 118.0px vs Siebel 145px",
+        "height: Figma 20.0px vs Siebel 42px"
+      ]
+    },
+    {
+      "section": "Smart Agent",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "SMS Matrix",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "srch_toolbar_option",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Advanced Options; label=Advanced Options; id=srch_toolbar_option; width=39; height=40; fontSize=17px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 50, 92); color=rgb(0, 50, 92); typography.fontSize=17; typography.fontWeight=400; typography.color=rgb(0, 50, 92)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "srch_toolbar_text_box",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Search Text Box; label=Search Text Box; id=srch_toolbar_text_box; width=162; height=36; fontSize=13px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(114, 119, 128); color=rgb(41, 48, 63); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(41, 48, 63)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "SWEApplet1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "name=SWEApplet1; id=SWEApplet1; width=0; height=0; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(51, 51, 51); color=rgb(51, 51, 51); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(51, 51, 51)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "SWEBottomHidden1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "id=SWEBottomHidden1; width=0; height=0; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(51, 51, 51); color=rgb(51, 51, 51); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(51, 51, 51)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "SWETopHidden1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "id=SWETopHidden1; width=0; height=0; fontSize=13px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgb(51, 51, 51); color=rgb(51, 51, 51); typography.fontSize=13; typography.fontWeight=400; typography.color=rgb(51, 51, 51)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "Trouble Tickets",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-227",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Home; id=ui-id-227; width=71; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-228",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Customer Overview; id=ui-id-228; width=168; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-229",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Cases; id=ui-id-229; width=73; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-230",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Connection; id=ui-id-230; width=109; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-231",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Channel Validation; id=ui-id-231; width=161; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-232",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Service Request; id=ui-id-232; width=145; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-233",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Customer Accounts; id=ui-id-233; width=167; height=42; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=400; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-272",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Sales Calculator; id=ui-id-272; width=153; height=44; fontSize=16px; backgroundColor=rgb(255, 255, 255); borderColor=rgb(0, 34, 68) rgb(0, 34, 68) rgb(230, 0, 0); color=rgb(0, 34, 68); typography.fontSize=16; typography.fontWeight=700; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-275",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Sales calculator; id=ui-id-275; width=108; height=36; fontSize=14px; backgroundColor=rgba(0, 0, 0, 0); borderColor=rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgb(0, 34, 68); color=rgb(0, 34, 68); typography.fontSize=14; typography.fontWeight=700; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "ui-id-276",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "text=Search all quotes; id=ui-id-276; width=110; height=34; fontSize=14px; backgroundColor=rgb(240, 242, 245); borderColor=rgba(0, 0, 0, 0); color=rgb(0, 34, 68); typography.fontSize=14; typography.fontWeight=300; typography.color=rgb(0, 34, 68)",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    },
+    {
+      "section": "UNISIM Blacklist IDs",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "unmatched",
+      "sourceValue": "Missing in Figma reference tree",
+      "targetValue": "Visible in page text",
+      "reason": "Detected in Siebel UI but not found in Figma reference tree.",
+      "details": [
+        "Detected in Siebel UI but not found in Figma reference tree."
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "section": ".Input / Item / Label Horizontal",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=.Input / Item / Label Horizontal; width=95.0; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "3 column form",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=3 column form; width=1278.0; height=84.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Breadcrumb 1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Breadcrumb 1; width=103.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Breadcrumb link",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Breadcrumb link; text=Sales calculator; width=99.0; height=20.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#063B68",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Breadcrumb wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Breadcrumb wrapper; width=1366.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Breadcrumbs",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Breadcrumbs; width=103.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Button",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Button; width=57.0; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Chevron",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Chevron; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Chevron wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Chevron wrapper; width=12.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Column",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Column; width=415.3333435058594; height=84.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Content",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Content; width=33.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Content wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Content wrapper; width=116.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Controls",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Controls; width=424.0; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Dropdown",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Dropdown; width=160.0; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Edit",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Edit; text=Edit; width=25.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Fields",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Fields; width=324.0; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "File",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=File; text=File; width=23.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Form item / Horizontal",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Form item / Horizontal; width=415.3299865722656; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Help",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Help; text=Help; width=29.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Icon",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Icon; width=24.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "iHelp",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=iHelp; text=iHelp; width=32.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "image 8",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=image 8; width=150.58824157714844; height=40.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Input / Basic",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Input / Basic; width=320.3299865722656; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Input Label",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Input Label; text=First name; width=76.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Input placeholder",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Input placeholder; width=296.3299865722656; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#A3A3AD",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Input wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Input wrapper; width=320.3299865722656; height=36.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Label",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Label; text=Next; width=33.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#FFFFFF",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Lead capture",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Lead capture; width=1318.0; height=224.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Lead capture (new customer)",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Lead capture (new customer); width=1366.0; height=768.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Logo",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Logo; width=150.58824157714844; height=40.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Main",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Main; width=1366.0; height=152.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Menu bar",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Menu bar; width=695.4117431640625; height=16.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Navigate",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Navigate; text=Navigate; width=56.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / Appstore",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / Appstore; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / Comment",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / Comment; width=24.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / CustomerService",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / CustomerService; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / Down",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / Down; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / Global",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / Global; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Outlined / User",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Outlined / User; width=24.0; height=24.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Overflow wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Overflow wrapper; width=24.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "overlay1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=overlay1; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "overlay2",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=overlay2; width=20.0; height=20.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "placeholder",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=placeholder; width=12.0; height=12.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Primary tabs",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Primary tabs; width=1366.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Query",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Query; text=Query; width=39.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Quick links",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Quick links; text=Quick links; width=68.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Siebel header",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Siebel header; width=1366.0; height=184.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Site map",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Site map; text=Site map; width=56.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Spacer",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Spacer; width=415.33331298828125; height=84.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Subtab 1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Subtab 1; width=107.0; height=32.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Subtab 2",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Subtab 2; width=109.0; height=32.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Subtabs",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Subtabs; width=1366.0; height=32.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 1",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 1; width=71.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 2",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 2; width=169.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 3",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 3; width=110.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 4",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 4; width=162.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 5",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 5; width=146.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 6",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 6; width=167.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 7",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 7; width=77.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab 8",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab 8; width=150.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab title",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab title; text=Home; width=43.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tab wrapper",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tab wrapper; width=1270.0; height=44.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tasks",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tasks; text=Tasks; width=36.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Text",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Text; width=116.0; height=20.0; typography.fontSize=16.0; typography.fontWeight=400; typography.color=#A3A3AD",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Tools",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Tools; text=Tools; width=33.0; height=16.0; typography.fontSize=14.0; typography.fontWeight=400; typography.color=#002244",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    },
+    {
+      "section": "Top",
+      "figmaFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page-figma-full.json",
+      "siebelFile": "U:\\Users\\vp115827\\Documents\\Harish-siebelfigma\\Harish-work\\Figma agent\\output\\sales-calculator-page.json",
+      "status": "missing",
+      "sourceValue": "element=Top; width=1366.0; height=40.0",
+      "targetValue": "Missing in Siebel capture",
+      "reason": "Present in Figma structure but not found in captured Siebel page data.",
+      "details": [
+        "Present in Figma structure but not found in captured Siebel page data."
+      ]
+    }
+  ]
+}

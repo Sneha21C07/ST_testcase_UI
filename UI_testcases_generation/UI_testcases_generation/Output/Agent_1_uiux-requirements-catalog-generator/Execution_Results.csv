@@ -1,0 +1,41 @@
+TOM_NUM,TOM_Description,User_Journey,Navigation_Steps,Acceptance_Criteria,Result,Failure_Reason,Result_Image
+ST_MODEMMAC_001,"Validate that during order entry with a Mac Address-managed modem, the system resolves the MAC from IMEI List via the compatibility matrix and uses MAC in downstream provisioning.","Order-driven MAC lookup and compatibility matrix validation","Step 1: Login to Siebel with valid sales order user credentials; navigate to the Fibre or Orders main screen.
+Step 2: Click New Order button or locate Fibre Connect order entry applet in the active view.
+Step 3: In the Order Header section, fill in required fields: Order Type (select Fibre Connect or Modem Change), Customer MSISDN/Account, and Service Type.
+Step 4: In the Order Item sub-applet, click Add Row or New Line Item and enter Product Code for a TP-Link VX420-G2H modem product.
+Step 5: In the Modem Details section (NBN Order Modem Details applet), enter the modem serial number in the Serial Number or Device Id field.
+Step 6: Click Save Order or Continue button to trigger backend validation; observe the system executes validation without error.
+Step 7: Verify backend processing: system queries VF IMEI List by serial number (VHA Type = MODEM) to retrieve Product Code and VF MAC Address; queries VHA Configuration List (Type = TPGT_usMODEM_usCOMPATIBILITY_usMATRIX, String 1 = Product Code, String 3 = Live, Active Flg = Y); reads String 7; if String 7 = Mac Address, MAC identifier is selected for provisioning.
+Step 8: Confirm order save completes without validation error; navigate to the Order Item line and verify VF MAC Address field (or Modem MAC) displays the resolved value from IMEI List.","Backend MAC lookup executes without error; order save completes; VF MAC Address field is populated with value from IMEI List; no validation error occurs when matrix preference is Mac Address.",Not Executed,,
+ST_MODEMMAC_002,"Validate that a bulk IMEI import normalizes a MAC value to lower case without separators before persisting and matching the record to the IMEI list.","Bulk IMEI import with MAC present in source feed","Step 1: Login to Siebel with a user who can access bulk IMEI import processing.
+Step 2: Open the bulk IMEI processing job or batch screen and load the modem feed file.
+Step 3: Review the incoming record that includes a serial number and a MAC address value, such as AA:BB:CC:DD:EE:FF.
+Step 4: Siebel reads the MAC field from the bulk record and normalizes it using lower-case and removal of non-alphanumeric characters.
+Step 5: The system saves the normalized value in the VF MAC Address field on the IMEI list or IMEI history record.
+Step 6: Confirm the system matches the record against the correct serial number and product code.
+Step 7: Complete the bulk processing write and verify the record status is updated without a duplicate or failed match.
+Step 8: Re-open the IMEI record and validate that the stored value is normalized and consistent with the source record.","Bulk import accepts a MAC value, strips separators and case variability, and persists the normalized value to the IMEI record and related history if applicable.",Not Executed,,
+ST_MODEMMAC_003,"Validate that order save persists the MAC value to the asset record when the compatibility matrix determines Mac Address management is required.","Order save with MAC persistence for Mac Address-managed modem","Step 1: Login to Siebel as a sales or service user with order management and asset view rights; navigate to Orders or Service Requests main screen.
+Step 2: Create a new order using Fibre Connect or Modem Change template; select a TP-Link product (e.g., VX420-G2H) from the product selection applet.
+Step 3: In the Order Item details, locate the Modem Details sub-section (NBN Order Modem Details applet) and enter the modem serial number in the Serial Number field.
+Step 4: Click Save Order; system executes order save trigger; observe no validation error message appears.
+Step 5: Verify backend processing: system calls VHA Mac Address BS service with the entered serial number; service queries VF IMEI List (IMEI = serial number, VHA Type = MODEM) to retrieve Product Code and VF MAC Address from the matching IMEI record.
+Step 6: Verify backend processing: system queries VHA Configuration List for the active live matrix row (Type = TPGT_usMODEM_usCOMPATIBILITY_usMATRIX, String 1 = Product Code retrieved from IMEI, String 3 = Live, Active Flg = Y); reads String 7 value; if String 7 = Mac Address, system populates the VF MAC Address field on the asset or order item record.
+Step 7: Remain on the saved Order view; scroll to or navigate to the Order Item or Asset Details section; locate and verify the VF MAC Address field displays the MAC value retrieved from the IMEI record (e.g., aabbccddeeff format if MAC was AA:BB:CC:DD:EE:FF in source).
+Step 8: Confirm the order record status shows Saved or Submitted without any Validation Error status; confirm the MAC value is persisted and visible in the asset or order modem line item record.","Order save persists MAC value to asset/order record; backend MAC lookup and matrix evaluation complete without error; VF MAC Address field is visible and populated with the value from IMEI List; no validation errors occur; downstream provisioning uses MAC identifier per matrix preference.",Not Executed,,
+ST_MODEMMAC_004,"Validate replacement and lifecycle update behavior where the system resolves a modem MAC from the IMEI list and writes it back to the related asset or history record.","Replace modem and lifecycle update with MAC lookup","Step 1: Login to Siebel with a user who can process modem replacement or lifecycle actions.
+Step 2: Open the asset or modem replacement record and identify the active modem serial number to replace.
+Step 3: Enter the replacement serial number and trigger the replacement or lifecycle update flow.
+Step 4: Siebel calls the MAC lookup logic with the modem serial number and retrieves the matching product code and VF MAC Address.
+Step 5: The replacement flow updates the related asset record and history record with the resolved MAC value.
+Step 6: Confirm the original active record is inactivated or superseded as required by the lifecycle pattern.
+Step 7: Re-query the relevant IMEI history record and validate the VF MAC Address field is present and correctly associated to the lifecycle record.
+Step 8: Complete the replacement flow and confirm no error is raised when the MAC value is available.","Replacement or lifecycle updates must read the serial number, resolve the corresponding MAC from the IMEI list, and persist the MAC to the relevant asset or history record when the product matrix requires MAC management.",Not Executed,,
+ST_MODEMMAC_005,"Validate that the full modem management logic remains driven by the compatibility matrix and continues to operate with the serial number path when the matrix does not specify Mac Address.","Compatibility-matrix-driven serial vs MAC management","Step 1: Login to Siebel and open a modem management or product configuration page.
+Step 2: Select a product record that is configured in the modem compatibility matrix.
+Step 3: Query the VHA Configuration List using Type = TPGT_usMODEM_usCOMPATIBILITY_usMATRIX and the product code.
+Step 4: Confirm the matrix returns a live, active row and read String 7.
+Step 5: If String 7 equals Mac Address, execute the MAC-based path; if not, execute the serial-number path.
+Step 6: Verify the downstream identifier used for the order, provision, or asset update matches the matrix decision.
+Step 7: Save the record and validate there is no unintended switching between serial-number and MAC-based handling.
+Step 8: Re-test the scenario for a second product row to ensure the compatibility matrix remains the authority for the method chosen.","The selected management mode must always be derived from the compatibility matrix; the serial-number and MAC-address flows are mutually exclusive based on the active matrix value.",Not Executed,,

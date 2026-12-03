@@ -1,0 +1,160 @@
+id=3 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 18.0, True)}
+    'Connected AI Delivery Fabric | Enterprise Value Across the SDLC'
+id=4 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 11.0, None)}
+    'A connected portfolio of AI capabilities improving traceability, engineering velocity, quality assurance and governed delivery.'
+id=6 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.4, True)}
+    'CONNECTED AI VALUE CHAIN'
+id=7 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.5, None)}
+    'Assist  â€¢  Automate  â€¢  Assure'
+id=9 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Business alignment'
+id=11 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Design assurance'
+id=13 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Engineering velocity'
+id=15 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Quality by design'
+id=17 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Release confidence'
+id=19 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'Governed scale'
+id=23 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '01'
+id=24 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'PLAN & DEFINE'
+id=26 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=27 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 10.1, True)}
+    'TOM â†’ BRS Build Agent'
+id=28 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.9, None)}
+    'Converts the target operating model into a structured, traceable business requirements specification.'
+id=30 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=31 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'Traceability\nReduced Rework\nFaster Alignment'
+id=33 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'IN PROGRESS'
+id=38 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '02'
+id=39 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.5, True)}
+    'DESIGN & ARCHITECT'
+id=41 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=42 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.0, True)}
+    'Design Traceability Agent'
+id=43 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.6, False)}
+    'Identifies gaps and maintains traceability from business intent to solution design.'
+id=45 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.69, True)}
+    'IFC Reconstruction Agent'
+id=46 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.6, False)}
+    'Reconstructs interface specifications from code, API payloads and logs.'
+id=48 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'HANDED OVER'
+id=53 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '03'
+id=54 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'BUILD & VALIDATE'
+id=55 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.0, True)}
+    'AI ENGINEERING AGENTS'
+id=58 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.9, True)}
+    'Brownfield Enhancement Analyzer'
+id=59 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, None)}
+    'Assesses change impact, dependencies and delivery risk.'
+id=62 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.9, True)}
+    'Siebel Backend Enhancement Agent'
+id=63 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, None)}
+    'Generates backend enhancements, unit tests and execution results.'
+id=66 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.9, True)}
+    'Siebel OpenUI Enhancement Agent'
+id=67 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, None)}
+    'Assesses journey impact and recommends validated OpenUI changes.'
+id=69 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=70 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'Engineering Velocity\nImpact Clarity\nChange Assurance'
+id=72 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'IN PROGRESS'
+id=77 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '04'
+id=78 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'CODE REVIEW'
+id=80 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=81 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 10.1, True)}
+    'Code Quality & Standards Agent'
+id=82 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.9, None)}
+    'Evaluates Siebel code against standards and recommends remediation.'
+id=84 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=85 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'Code Quality\nStandards Compliance\nReview Efficiency'
+id=87 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'IN PROGRESS'
+id=92 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '05'
+id=93 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.1, True)}
+    'TEST & VALIDATE'
+id=95 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=96 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.0, True)}
+    'UI Alignment & Functional Test Agent'
+id=97 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.0, False)}
+    'Generates and executes UI alignment and functional tests using HLD and Figma inputs.'
+id=99 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=100 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'Release Confidence\nCoverage Assurance\nDefect Prevention'
+id=102 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'HANDED OVER'
+id=107 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    '06'
+id=108 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.5, True)}
+    'RELEASE & DEPLOY'
+id=110 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=111 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 9.0, True)}
+    'Automated Code Promotion'
+id=112 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.6, False)}
+    'Automates controlled promotion of backend and OpenUI changes across environments.'
+id=114 wrap=True auto=NONE (0) ins=(0.00,0.00) fonts={('Aptos', 9.0, True)}
+    'Reference Data Automation'
+id=115 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.6, False)}
+    'Automates LoV, price-list and data-map processing.'
+id=117 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'IN USE'
+id=120 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'KEY DECISIONS'
+id=121 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.19, True)}
+    'PLATFORM & GOVERNANCE'
+id=122 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.9, None)}
+    'Approve scalable AI infrastructure, foundational software and governance tooling.'
+id=123 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'FIGMA & MCP ENABLEMENT'
+id=124 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, False)}
+    'Provide Figma Dev Seats and scalable MCP tool-call capacity.'
+id=126 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.4, True)}
+    'E2E AI TRANSFORMATION'
+id=127 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.0, True)}
+    'Connected context'
+id=129 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.0, True)}
+    'Governed assets'
+id=131 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.0, True)}
+    'Human oversight'
+id=133 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.0, True)}
+    'Measured outcomes'
+id=136 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 6.9, None)}
+    'Source: BSS E2E storyline.xlsx'
+id=137 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.10,0.06) fonts={('Aptos', 8.4, True)}
+    'Design Confidence\nGap Visibility\nIFC Coverage'
+id=138 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.10,0.06) fonts={('Aptos', 8.4, True)}
+    'Deployment Efficiency\nReduced Manual Effort\nPromotion Consistency'
+id=47 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=65 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 8.1, True)}
+    'AI'
+id=153 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.00,0.00) fonts={('Aptos', 7.8, True)}
+    'BENEFITS'
+id=156 wrap=False auto=SHAPE_TO_FIT_TEXT (1) ins=(0.10,0.05) fonts={('Aptos', 8.0, True)}
+    'COPILOT GOVERNANCE'
+id=157 wrap=True auto=TEXT_TO_FIT_SHAPE (2) ins=(0.10,0.05) fonts={('Aptos', 8.0, None)}
+    'Standardize licensing, credit utilization and acceptance-rate reporting.'
