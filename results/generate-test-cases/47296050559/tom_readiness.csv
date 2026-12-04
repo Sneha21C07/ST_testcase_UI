@@ -1,0 +1,72 @@
+TOM_NUM,User_Journey,PARAMETER_COUNT,PENDING_COUNT,READY_TO_RUN,PENDING_PARAMETERS,CONFLICT_COUNT,CONFLICT_PARAMETERS,REFERENCE_WORKBOOK_READY
+TOM_01,Mobile PLP - Page shell,14,0,YES,,0,,YES
+TOM_02,Mobile PLP - Mobile phones tab default,9,0,YES,,0,,YES
+TOM_03,Mobile PLP - Mobile phones pagination,9,0,YES,,0,,YES
+TOM_04,Mobile PLP - Add to cart validation no selection,8,0,YES,,0,,YES
+TOM_05,Mobile PLP - Add to cart validation missing plan,12,0,YES,,0,,YES
+TOM_06,Mobile PLP - Plan-first selection,9,0,YES,,0,,YES
+TOM_07,Mobile PLP - Device-first selection,13,0,YES,,0,,YES
+TOM_08,Mobile PLP - Add to cart success,14,0,YES,,0,,YES
+TOM_09,Mobile PLP - Service added toast,14,0,YES,,0,,YES
+TOM_10,Mobile PLP - Add second service,20,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_11,Mobile PLP - Remove service,21,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_12,Mobile PLP - Remove all new services,21,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_13,Mobile PLP - Clear selection in listing,11,0,YES,,0,,YES
+TOM_14,Mobile PLP - Same as coverage check disabled,6,0,YES,,0,,YES
+TOM_15,Mobile PLP - Same as coverage check enabled,14,0,YES,,0,,YES
+TOM_16,Mobile PLP - Search device,9,0,YES,,1,SEARCH_KEYWORD,YES
+TOM_17,Mobile PLP - Sort by Most popular,14,0,YES,,0,,YES
+TOM_18,Mobile PLP - Sort by price high,8,0,YES,,0,,YES
+TOM_19,Mobile PLP - Sort by price low,9,0,YES,,0,,YES
+TOM_20,Mobile PLP - Filter by brand,10,0,YES,,0,,YES
+TOM_21,Mobile PLP - Check store stock entry,9,0,YES,,0,,YES
+TOM_22,Mobile PLP - Stock state In Stock,14,0,YES,,0,,YES
+TOM_23,Mobile PLP - Stock state warning path,11,1,NO,SKU_NON_ORDERABLE,0,,NO
+TOM_24,Mobile PLP - RTSA technical error,16,1,NO,SKU_RTSA_ERROR,0,,NO
+TOM_25,Mobile PLP - Plans panel default,9,0,YES,,0,,YES
+TOM_26,Mobile PLP - Plan links open,9,0,YES,,0,,YES
+TOM_27,Mobile PLP - Quote max service limit,58,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_28,Mobile PLP - Purchase and offer details open,14,0,YES,,0,,YES
+TOM_29,Mobile PLP - Purchase and offer details close,14,0,YES,,0,,YES
+TOM_30,Mobile PLP - Bundle calculation default,20,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_31,Mobile PLP - Bundle calculation completed note,20,0,YES,,5,"PLAN_2, DEVICE_2, DEVICE_2_STORAGE, DEVICE_2_COLOUR, DEVICE_2_TERM",YES
+TOM_32,Mobile PLP - Bundle not eligible note,12,4,NO,"PLAN_NON_BUNDLE, DEVICE_NON_BUNDLE, DEVICE_NON_BUNDLE_STORAGE, DEVICE_NON_BUNDLE_TERM",0,,NO
+TOM_33,Mobile PLP - Values not updated popup,15,0,YES,,1,DEVICE_1_STORAGE_ALT,YES
+TOM_34,Mobile PLP - Values popup proceed via recalc,15,0,YES,,1,DEVICE_1_STORAGE_ALT,YES
+TOM_35,Mobile PLP - Edit service entry,14,0,YES,,0,,YES
+TOM_36,Mobile PLP - Cancel editing,15,0,YES,,1,DEVICE_1_STORAGE_ALT,YES
+TOM_37,Mobile PLP - Create quote action,14,0,YES,,0,,YES
+TOM_38,Mobile PLP - Create order action,14,0,YES,,0,,YES
+TOM_39,Mobile PLP - Save quote and exit,14,0,YES,,0,,YES
+TOM_40,Mobile PLP - Tablets and MBB tab,10,0,YES,,0,,YES
+TOM_41,Mobile PLP - Tablets and MBB selected state,10,0,YES,,0,,YES
+TOM_42,Mobile PLP - Bundles tab,9,0,YES,,1,BUNDLE_1,NO
+TOM_43,Mobile PLP - Bundles deselect/reset,9,0,YES,,1,BUNDLE_1,NO
+TOM_44,Mobile PLP - Wearables tab listing,15,0,YES,,0,,YES
+TOM_45,Mobile PLP - Wearables max boundary,21,6,NO,"WEARABLE_2, WEARABLE_3, WEARABLE_4, WEARABLE_5, WEARABLE_6, CART_UPDATE_BUTTON",0,,NO
+TOM_46,Mobile PLP - Accessories tab listing,16,0,YES,,0,,YES
+TOM_47,Mobile PLP - Accessories max boundary,26,11,NO,"ACCESSORY_2, ACCESSORY_3, ACCESSORY_4, ACCESSORY_5, ACCESSORY_6, ACCESSORY_7, ACCESSORY_8, ACCESSORY_9, ACCESSORY_10, ACCESSORY_11, CART_UPDATE_BUTTON",0,,NO
+TOM_48,Mobile PLP - Accessories delivery postcode,17,1,NO,CART_UPDATE_BUTTON,0,,NO
+TOM_49,Mobile PLP - Correct page redirection from tabs,15,0,YES,,0,,YES
+TOM_50,Mobile PLP - Footer action persistence,9,0,YES,,0,,YES
+TOM_51,Mobile PLP - SIM Only quantity guardrail,10,0,YES,,0,,YES
+TOM_52,Mobile PLP - Plan-first compatible device set,9,0,YES,,0,,YES
+TOM_53,Mobile PLP - Incompatible device block,10,1,NO,DEVICE_INCOMPATIBLE_WITH_PLAN_1,0,,NO
+TOM_54,Mobile PLP - RTSA re-trigger storage change,12,0,YES,,1,DEVICE_1_STORAGE_ALT,YES
+TOM_55,Mobile PLP - RTSA re-trigger colour change,12,0,YES,,0,,YES
+TOM_56,Mobile PLP - RTSA re-trigger device change,11,0,YES,,1,DEVICE_2,YES
+TOM_57,Mobile PLP - Wearable RTSA re-trigger colour,17,1,NO,WEARABLE_1_COLOUR_ALT,0,,NO
+TOM_58,Mobile PLP - Wearable RTSA re-trigger case size,17,1,NO,WEARABLE_1_CASE_SIZE_ALT,0,,NO
+TOM_59,Mobile PLP - Wearable RTSA re-trigger band,17,1,NO,WEARABLE_1_BAND_ALT,0,,NO
+TOM_60,Mobile PLP - Wearable RTSA re-trigger band size,17,1,NO,WEARABLE_1_BAND_SIZE_ALT,0,,NO
+TOM_61,Mobile PLP - Dedicated stock status Low Stock,11,1,NO,SKU_LOW_STOCK,0,,NO
+TOM_62,Mobile PLP - Dedicated stock status Back-order,11,1,NO,SKU_BACKORDER,0,,NO
+TOM_63,Mobile PLP - Dedicated stock status Non-Orderable,11,1,NO,SKU_NON_ORDERABLE,0,,NO
+TOM_64,Mobile PLP - Check store stock selection gate,9,0,YES,,0,,YES
+TOM_65,Mobile PLP - Pagination selection persistence,10,0,YES,,0,,YES
+TOM_66,Mobile PLP - Filter persistence across pagination,10,0,YES,,0,,YES
+TOM_67,Mobile PLP - Multiple plan selection to separate services,10,0,YES,,1,PLAN_2,YES
+TOM_68,Mobile PLP - Wearables prerequisite validation,15,0,YES,,0,,YES
+TOM_69,Mobile PLP - Accessories prerequisite validation,15,0,YES,,0,,YES
+TOM_70,Mobile PLP - Device care prerequisite validation,12,0,YES,,0,,YES
+TOM_71,Mobile PLP - Save and Resume full persistence,17,1,NO,CART_UPDATE_BUTTON,0,,NO
