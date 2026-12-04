@@ -220,7 +220,16 @@ jobs:
           SIEBEL_USERNAME: ${{ secrets.SIEBEL_USERNAME }}
           SIEBEL_USER: ${{ secrets.SIEBEL_USERNAME }}
           SIEBEL_PASSWORD: ${{ secrets.SIEBEL_PASSWORD }}
-        run: xvfb-run -a python orchestrator.py --stage 1 --no-prompt
+        run: |
+          missing=()
+          for name in SIEBEL_URL SIEBEL_USERNAME SIEBEL_PASSWORD; do
+            if [ -z "${!name}" ]; then missing+=("$name"); fi
+          done
+          if [ "${#missing[@]}" -ne 0 ]; then
+            echo "::error::Siebel capture requires repository secrets: ${missing[*]}. Configure them or set run_orchestra to false for generation only."
+            exit 1
+          fi
+          xvfb-run -a python orchestrator.py --stage 1 --no-prompt
 
       - name: Execute OrchestraAgent - Figma Extraction
         if: env.RUN_ORCHESTRA == 'true'
