@@ -1,0 +1,34 @@
+TOM_NUM,PARAMETER,VALUE_TO_PROVIDE,WHY_NEEDED,HOW_TO_GET / EXAMPLE
+TOM_23,SKU_NON_ORDERABLE,<STUB_OR_DATA_TEAM>,"Variant must return Low Stock, Back Order or Non-Orderable",Raise an NPE data/stub request (or configure the RTSA stub) so that VHAGetStockAvailability returns the stated state for a known SKU; paste the product code in the same format as MA6A4FE/A. Then note which device card that SKU belongs to.
+TOM_24,SKU_RTSA_ERROR,<STUB_OR_DATA_TEAM>,"Device for which VHAGetStockAvailability returns a technical ErrorCode (not null, not 1001)","Raise an NPE data/stub request (or configure the RTSA stub) so that VHAGetStockAvailability returns a technical ErrorCode (not null, not 1001) for a known SKU; paste the product code in the same format as MA6A4FE/A."
+TOM_32,PLAN_NON_BUNDLE,<STUB_OR_DATA_TEAM>,Must be a plan that is NOT eligible for bundle and save,"In E2E09 add PLAN_NAME_1 + DEVICE_NAME_1 as service 1, start service 2 with a candidate plan and click Calculate Bundle & Save until the message 'The items in your cart are not eligible for bundle and save.' appears; copy that plan tile title exactly."
+TOM_32,DEVICE_NON_BUNDLE,<STUB_OR_DATA_TEAM>,Must be a device that is NOT eligible for bundle and save,"In E2E09 add service 1 (DEVICE_NAME_1 + PLAN_NAME_1), then add a candidate device as service 2 and click Calculate Bundle & Save; the device is correct when 'The items in your cart are not eligible for bundle and save.' is shown. Copy its card title exactly."
+TOM_32,DEVICE_NON_BUNDLE_STORAGE,<STUB_OR_DATA_TEAM>,Storage of DEVICE_NON_BUNDLE,Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_32,DEVICE_NON_BUNDLE_TERM,<STUB_OR_DATA_TEAM>,Payment term of DEVICE_NON_BUNDLE,Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_45,WEARABLE_2,<CONFIRM_IN_UI>,Wearable card name 2,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_45,WEARABLE_3,<CONFIRM_IN_UI>,Wearable card name 3,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_45,WEARABLE_4,<CONFIRM_IN_UI>,Wearable card name 4,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_45,WEARABLE_5,<CONFIRM_IN_UI>,Wearable card name 5,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_45,WEARABLE_6,<CONFIRM_IN_UI>,Wearable card name 6 (over limit),Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_45,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,Label of the button that commits wearable/accessory selections to the cart,Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_47,ACCESSORY_2,<CONFIRM_IN_UI>,Accessory card name 2,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_3,<CONFIRM_IN_UI>,Accessory card name 3,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_4,<CONFIRM_IN_UI>,Accessory card name 4,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_5,<CONFIRM_IN_UI>,Accessory card name 5,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_6,<CONFIRM_IN_UI>,Accessory card name 6,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_7,<CONFIRM_IN_UI>,Accessory card name 7,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_8,<CONFIRM_IN_UI>,Accessory card name 8,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_9,<CONFIRM_IN_UI>,Accessory card name 9,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_10,<CONFIRM_IN_UI>,Accessory card name 10,Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,ACCESSORY_11,<CONFIRM_IN_UI>,Accessory card name 11 (over limit),Open the PLP in the target environment and copy the exact visible card/option title as displayed.
+TOM_47,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,Label of the button that commits wearable/accessory selections to the cart,Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_48,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,Label of the button that commits wearable/accessory selections to the cart,Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_53,DEVICE_INCOMPATIBLE_WITH_PLAN_1,<STUB_OR_DATA_TEAM>,Original says 'a device outside the compatible set for the selected plan',"In E2E09 select the plan used by the TOM, then look in the Mobiles carousel for a device card that is greyed out / cannot be selected or is missing from the compatible list; copy its title exactly."
+TOM_57,WEARABLE_1_COLOUR_ALT,<CONFIRM_IN_UI>,"Another colour of WEARABLE_1, different from WEARABLE_COLOUR_1",Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_58,WEARABLE_1_CASE_SIZE_ALT,<CONFIRM_IN_UI>,"Another case size of WEARABLE_1, different from WEARABLE_CASE_SIZE_1",Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_59,WEARABLE_1_BAND_ALT,<CONFIRM_IN_UI>,"Another band of WEARABLE_1, different from WEARABLE_BAND_1",Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_60,WEARABLE_1_BAND_SIZE_ALT,<CONFIRM_IN_UI>,"Another band size of WEARABLE_1, different from WEARABLE_BAND_SIZE_1",Capture in E2E09 UI and copy the exact label/title as displayed.
+TOM_61,SKU_LOW_STOCK,<STUB_OR_DATA_TEAM>,SKU where VHAGetStockAvailability returns StockAvailability = 'Low Stock',Raise an NPE data/stub request (or configure the RTSA stub) so that VHAGetStockAvailability returns 'Low Stock' for a known SKU; paste the product code in the same format as MA6A4FE/A.
+TOM_62,SKU_BACKORDER,<STUB_OR_DATA_TEAM>,SKU where VHAGetStockAvailability returns StockAvailability = 'Back Order' with an EstShipmentDt value,Raise an NPE data/stub request (or configure the RTSA stub) so that VHAGetStockAvailability returns 'Back Order' (with EstShipmentDt) for a known SKU; paste the product code in the same format as MA6A4FE/A.
+TOM_63,SKU_NON_ORDERABLE,<STUB_OR_DATA_TEAM>,"Variant must return Low Stock, Back Order or Non-Orderable",Raise an NPE data/stub request (or configure the RTSA stub) so that VHAGetStockAvailability returns the stated state for a known SKU; paste the product code in the same format as MA6A4FE/A. Then note which device card that SKU belongs to.
+TOM_71,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,Label of the button that commits wearable/accessory selections to the cart,Capture in E2E09 UI and copy the exact label/title as displayed.
