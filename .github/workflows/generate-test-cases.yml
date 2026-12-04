@@ -166,6 +166,7 @@ jobs:
       # Commit the generated test cases straight away, so they reach the repo
       # (and the app) even if the OrchestraAgent stages below fail.
       - name: Commit generated test cases
+        id: commit_generated
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
@@ -176,8 +177,12 @@ jobs:
           fi
           git commit -m "Generated test cases for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
           for attempt in 1 2 3; do
-            #git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            # The local commit contains generated files, which should win on a rerun.
+            if git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME:-main}"; then
+              git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            else
+              git rebase --abort || true
+            fi
             sleep $((attempt * 5))
           done
           echo "Could not push the generated test cases" >&2
@@ -261,7 +266,7 @@ jobs:
       # updated workbook). Screenshots are not committed, as they can hold live
       # customer data. Runs even if a stage failed, so partial results are kept.
       - name: Commit OrchestraAgent results
-        if: always() && env.RUN_ORCHESTRA == 'true'
+        if: always() && env.RUN_ORCHESTRA == 'true' && steps.commit_generated.outcome == 'success'
         run: |
           mkdir -p "$RESULTS_DIR/orchestra"
           [ -f artifacts/3_testcases.xlsx ] && cp artifacts/3_testcases.xlsx "$RESULTS_DIR/orchestra/3_testcases.xlsx"
@@ -281,8 +286,11 @@ jobs:
           fi
           git commit -m "OrchestraAgent results for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
           for attempt in 1 2 3; do
-            #git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            if git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME:-main}"; then
+              git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            else
+              git rebase --abort || true
+            fi
             sleep $((attempt * 5))
           done
           echo "Could not push the OrchestraAgent results" >&2
