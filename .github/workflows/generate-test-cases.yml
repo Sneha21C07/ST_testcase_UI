@@ -176,7 +176,8 @@ jobs:
           fi
           git commit -m "Generated test cases for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
           for attempt in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            #git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
             sleep $((attempt * 5))
           done
           echo "Could not push the generated test cases" >&2
@@ -280,7 +281,8 @@ jobs:
           fi
           git commit -m "OrchestraAgent results for ${REQUIREMENT_ID} (run ${GITHUB_RUN_ID}) [skip ci]"
           for attempt in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            #git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" && git push origin "HEAD:${GITHUB_REF_NAME:-main}" && exit 0
             sleep $((attempt * 5))
           done
           echo "Could not push the OrchestraAgent results" >&2
