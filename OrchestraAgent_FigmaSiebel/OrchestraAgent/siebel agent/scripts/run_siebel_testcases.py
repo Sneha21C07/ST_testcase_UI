@@ -587,7 +587,8 @@ def main() -> int:
                         step_label = str(active_step_number) if active_step_number is not None else "unknown"
                         executed = f"Failed at step {step_label}"
                         detail = f"{type(error).__name__}: {str(error)}"
-                        print(f"Case {case_id} failed at step {step_label}: {type(error).__name__}", flush=True)
+                        #print(f"Case {case_id} failed at step {step_label}: {type(error).__name__}", flush=True)
+                        print(f"Case {case_id} failed at step {step_label}: {detail}", flush=True)
                     finally:
                         if not captures and page.url != "about:blank" and not _has_filled_password(page):
                             capture = _capture_page(page, case_id, active_step_number or 1, 1, settings, workspace_root)
