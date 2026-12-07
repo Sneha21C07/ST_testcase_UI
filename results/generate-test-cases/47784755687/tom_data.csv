@@ -1,0 +1,973 @@
+TOM_NUM,PARAMETER,VALUE,SOURCE,NOTE,STATUS
+TOM_01,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_01,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_01,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_01,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_01,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_01,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_01,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_01,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_01,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_02,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_02,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_02,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_02,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_02,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_02,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_02,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_02,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_02,BRAND_FILTER,Apple,TOKENS_CSV,Primary brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_03,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_03,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_03,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_03,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_03,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_03,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_03,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_03,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_03,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_04,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_04,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_04,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_04,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_04,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_04,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_04,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_04,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_05,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_05,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_05,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_05,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_05,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_05,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_05,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_05,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_05,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_05,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_05,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_05,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_06,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_06,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_06,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_06,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_06,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_06,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_06,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_06,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_06,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_07,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_07,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_07,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_07,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_07,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_07,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_07,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_07,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_08,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_08,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_08,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_08,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_08,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_08,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_08,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_08,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_09,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_09,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_09,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_09,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_09,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_09,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_09,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_09,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_10,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_10,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_10,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_10,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_10,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_10,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_10,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_10,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_10,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_10,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_10,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_10,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_10,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_11,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_11,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_11,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_11,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_11,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_11,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_11,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_11,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_11,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_11,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_11,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_11,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_11,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_11,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_11,REMOVE_CONFIRM_BUTTON,Yes Remove,TOKENS_CSV,Label of confirm button in removal dialog. Registry Default_Value (no SIT_Value). Source: Figma/HLD (not yet confirmed).,READY
+TOM_12,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_12,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_12,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_12,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_12,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_12,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_12,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_12,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_12,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_12,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_12,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_12,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_12,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_12,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_12,REMOVE_CONFIRM_BUTTON,Yes Remove,TOKENS_CSV,Label of confirm button in removal dialog. Registry Default_Value (no SIT_Value). Source: Figma/HLD (not yet confirmed).,READY
+TOM_13,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_13,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_13,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_13,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_13,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_13,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_13,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_13,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_13,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_13,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_13,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_14,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_14,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_14,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_14,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_14,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_14,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_15,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_15,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_15,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_15,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_15,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_15,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_15,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_15,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_15,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_16,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_16,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_16,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_16,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_16,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_16,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_16,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_16,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_16,SEARCH_KEYWORD,iPhone 17,TOKENS_CSV,Device search keyword. Registry SIT_Value. Source: = DEVICE_1. Reference workbook value differs: 'iPhone'. Registry value used.,CONFLICT
+TOM_17,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_17,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_17,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_17,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_17,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_17,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_17,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_17,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_17,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_18,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_18,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_18,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_18,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_18,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_18,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_18,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_18,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_19,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_19,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_19,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_19,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_19,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_19,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_19,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_19,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_19,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_20,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_20,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_20,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_20,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_20,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_20,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_20,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_20,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_20,BRAND_FILTER,Apple,TOKENS_CSV,Primary brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_20,BRAND_FILTER_2,Samsung,TOKENS_CSV,Second brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_21,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_21,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_21,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_21,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_21,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_21,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_21,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_21,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_21,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_22,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_22,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_22,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_22,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_22,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_22,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_22,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_22,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_23,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_23,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_23,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_23,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_23,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_23,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_23,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_23,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_23,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_23,SKU_NON_ORDERABLE,<STUB_OR_DATA_TEAM>,PENDING,Device card that returns Non-Orderable from RTSA. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_23,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_24,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_24,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_24,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_24,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_24,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_24,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_24,SKU_RTSA_ERROR,<STUB_OR_DATA_TEAM>,PENDING,Device card that returns an RTSA technical error (or stub). Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner / stub.,PENDING
+TOM_24,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_24,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_24,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_25,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_25,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_25,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_25,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_25,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_25,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_25,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_25,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_25,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_26,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_26,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_26,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_26,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_26,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_26,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_26,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_26,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_26,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_27,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_27,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_27,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_27,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_27,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_27,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_27,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_27,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_27,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_27,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_27,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_27,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_27,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_27,RUNTIME_PLAN_LIST,set by execution agent at runtime,RUNTIME,Plan tile names read at runtime. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_3,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_LIST,set by execution agent at runtime,RUNTIME,In-stock device card names read at runtime. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_3,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_3_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_3_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_4,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_4,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_4_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_4_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_5,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_5,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_5_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_5_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_6,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_6,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_6_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_6_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_7,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_7,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_7_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_7_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_8,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_8,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_8_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_8_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_9,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_9,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_9_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_9_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_10,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_10,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_10_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_10_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_PLAN_11,set by execution agent at runtime,RUNTIME,Plan picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_11,set by execution agent at runtime,RUNTIME,Device picked for New service n (n=3..11). Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_11_STORAGE,set by execution agent at runtime,RUNTIME,Storage picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_27,RUNTIME_DEVICE_11_TERM,set by execution agent at runtime,RUNTIME,Payment term picked for New service n. Logged by the execution agent; reused later in the same TOM only.,READY
+TOM_28,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_28,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_28,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_28,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_28,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_28,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_28,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_28,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_28,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_29,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_29,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_29,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_29,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_29,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_29,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_29,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_29,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_30,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_30,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_30,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_30,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_30,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_30,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_30,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_30,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_30,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_30,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_30,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_30,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_30,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_31,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_31,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_31,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_31,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_31,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_31,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_31,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_31,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_31,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_31,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_31,DEVICE_2_STORAGE,256GB,TOKENS_CSV,Second device storage. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: '2TB'. Registry value used.,CONFLICT
+TOM_31,DEVICE_2_COLOUR,Black,TOKENS_CSV,Second device colour. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'White'. Registry value used.,CONFLICT
+TOM_31,DEVICE_2_TERM,12 months,TOKENS_CSV,Second device payment term. Registry SIT_Value. Source: Figma default. Reference workbook value differs: '36 months'. Registry value used.,CONFLICT
+TOM_31,DEVICE_2_ADDON,None,TOKENS_CSV,Second device Device care option. Registry SIT_Value. Source: Figma (Device care None).,READY
+TOM_32,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_32,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_32,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_32,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_32,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_32,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_32,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_32,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_32,PLAN_NON_BUNDLE,<STUB_OR_DATA_TEAM>,PENDING,Plan that makes the cart not eligible for bundle and save. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_32,DEVICE_NON_BUNDLE,<STUB_OR_DATA_TEAM>,PENDING,Device used with PLAN_NON_BUNDLE. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_32,DEVICE_NON_BUNDLE_STORAGE,<STUB_OR_DATA_TEAM>,PENDING,Storage for DEVICE_NON_BUNDLE. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_32,DEVICE_NON_BUNDLE_TERM,<STUB_OR_DATA_TEAM>,PENDING,Payment term for DEVICE_NON_BUNDLE. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_33,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_33,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_33,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_33,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_33,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_33,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_33,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_33,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_33,DEVICE_1_STORAGE_ALT,128GB,TOKENS_CSV,Alternate storage for edit/RTSA tests. Registry SIT_Value. Source: Figma. Reference workbook value differs: '512GB'. Registry value used.,CONFLICT
+TOM_34,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_34,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_34,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_34,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_34,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_34,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_34,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_34,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_34,DEVICE_1_STORAGE_ALT,128GB,TOKENS_CSV,Alternate storage for edit/RTSA tests. Registry SIT_Value. Source: Figma. Reference workbook value differs: '512GB'. Registry value used.,CONFLICT
+TOM_35,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_35,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_35,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_35,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_35,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_35,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_35,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_35,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_35,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_36,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_36,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_36,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_36,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_36,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_36,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_36,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_36,DEVICE_1_STORAGE_ALT,128GB,TOKENS_CSV,Alternate storage for edit/RTSA tests. Registry SIT_Value. Source: Figma. Reference workbook value differs: '512GB'. Registry value used.,CONFLICT
+TOM_37,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_37,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_37,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_37,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_37,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_37,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_37,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_37,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_37,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_38,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_38,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_38,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_38,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_38,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_38,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_38,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_38,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_39,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_39,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_39,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_39,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_39,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_39,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_39,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_39,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_40,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_40,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_40,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_40,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_40,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_40,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_40,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_40,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_40,TABLET_PLAN_1,Vodafone Postpaid Infinite Data MTM Plans Aug 2025,TOKENS_CSV,Tablets & MBB plan tile name. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_40,TABLET_1,iPad Pro 13-inch,TOKENS_CSV,Tablets & MBB device card name. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_41,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_41,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_41,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_41,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_41,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_41,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_41,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_41,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_41,TABLET_PLAN_1,Vodafone Postpaid Infinite Data MTM Plans Aug 2025,TOKENS_CSV,Tablets & MBB plan tile name. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_41,TABLET_1,iPad Pro 13-inch,TOKENS_CSV,Tablets & MBB device card name. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_42,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_42,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_42,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_42,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_42,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_42,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_42,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_42,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_42,BUNDLE_1,NBN + Voice Plan Bundle,TOKENS_CSV,Bundle card name. Registry SIT_Value. Source: Figma. Reference workbook value differs: '<CONFIRM_IN_UI>'. Registry value used.,CONFLICT
+TOM_43,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_43,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_43,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_43,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_43,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_43,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_43,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_43,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_43,BUNDLE_1,NBN + Voice Plan Bundle,TOKENS_CSV,Bundle card name. Registry SIT_Value. Source: Figma. Reference workbook value differs: '<CONFIRM_IN_UI>'. Registry value used.,CONFLICT
+TOM_44,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_44,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_44,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_44,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_44,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_44,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_44,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_44,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_44,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_45,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_45,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_45,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_45,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_45,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_45,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_45,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_45,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_45,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_45,WEARABLE_2,<CONFIRM_IN_UI>,PENDING,Wearable card name 2. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_45,WEARABLE_3,<CONFIRM_IN_UI>,PENDING,Wearable card name 3. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_45,WEARABLE_4,<CONFIRM_IN_UI>,PENDING,Wearable card name 4. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_45,WEARABLE_5,<CONFIRM_IN_UI>,PENDING,Wearable card name 5. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_45,WEARABLE_6,<CONFIRM_IN_UI>,PENDING,Wearable card name 6 (over limit). Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_45,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,PENDING,Label of button that saves wearables/accessories to cart. Registry status 'Unbound - unconfirmed control'; value not supplied and not guessed. Source: Figma/HLD (not yet confirmed).,UNCONFIRMED
+TOM_46,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_46,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_46,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_46,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_46,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_46,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_46,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_46,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_46,APP_PAYMENT_TERM,36 months,TOKENS_CSV,Accessories APP payment term. Registry SIT_Value. Source: Figma.,READY
+TOM_46,ACCESSORY_1,PlayStation 5 Pro Console A,TOKENS_CSV,Accessory card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_47,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_47,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_47,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_47,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_47,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_47,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_47,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_47,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_47,ACCESSORY_1,PlayStation 5 Pro Console A,TOKENS_CSV,Accessory card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_47,ACCESSORY_2,<CONFIRM_IN_UI>,PENDING,Accessory card name 2. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_3,<CONFIRM_IN_UI>,PENDING,Accessory card name 3. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_4,<CONFIRM_IN_UI>,PENDING,Accessory card name 4. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_5,<CONFIRM_IN_UI>,PENDING,Accessory card name 5. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_6,<CONFIRM_IN_UI>,PENDING,Accessory card name 6. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_7,<CONFIRM_IN_UI>,PENDING,Accessory card name 7. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_8,<CONFIRM_IN_UI>,PENDING,Accessory card name 8. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_9,<CONFIRM_IN_UI>,PENDING,Accessory card name 9. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_10,<CONFIRM_IN_UI>,PENDING,Accessory card name 10. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,ACCESSORY_11,<CONFIRM_IN_UI>,PENDING,Accessory card name 11 (over limit). Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_47,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,PENDING,Label of button that saves wearables/accessories to cart. Registry status 'Unbound - unconfirmed control'; value not supplied and not guessed. Source: Figma/HLD (not yet confirmed).,UNCONFIRMED
+TOM_48,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_48,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_48,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_48,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_48,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_48,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_48,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_48,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_48,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_48,ACCESSORY_1,PlayStation 5 Pro Console A,TOKENS_CSV,Accessory card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_48,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,PENDING,Label of button that saves wearables/accessories to cart. Registry status 'Unbound - unconfirmed control'; value not supplied and not guessed. Source: Figma/HLD (not yet confirmed).,UNCONFIRMED
+TOM_49,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_49,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_49,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_49,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_49,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_49,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_49,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_49,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_49,BRAND_FILTER,Apple,TOKENS_CSV,Primary brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_50,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_50,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_50,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_50,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_50,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_50,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_50,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_50,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_50,BRAND_FILTER,Apple,TOKENS_CSV,Primary brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_51,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_51,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_51,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_51,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_51,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_51,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_51,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_51,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_51,PLAN_SIMO,Vodafone Postpaid Infinite,TOKENS_CSV,SIM Only plan tile name (VF AU SIMO CSR). Registry Default_Value (no SIT_Value). Source: HLD.,READY
+TOM_51,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_52,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_52,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_52,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_52,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_52,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_52,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_52,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_52,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_52,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_53,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_53,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_53,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_53,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_53,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_53,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_53,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_53,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_53,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_53,DEVICE_INCOMPATIBLE_WITH_PLAN_1,<STUB_OR_DATA_TEAM>,PENDING,Device not compatible with PLAN_1. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_54,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_54,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_54,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_54,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_54,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_54,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_54,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_54,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_54,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_54,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_54,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_54,DEVICE_1_STORAGE_ALT,128GB,TOKENS_CSV,Alternate storage for edit/RTSA tests. Registry SIT_Value. Source: Figma. Reference workbook value differs: '512GB'. Registry value used.,CONFLICT
+TOM_55,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_55,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_55,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_55,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_55,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_55,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_55,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_55,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_55,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_55,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_55,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_55,DEVICE_1_COLOUR_ALT,White,TOKENS_CSV,Alternate colour for RTSA colour test. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_56,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_56,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_56,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_56,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_56,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_56,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_56,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_56,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_56,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_56,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_56,DEVICE_2,iPhone 16,TOKENS_CSV,Second service device card name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Samsung'. Registry value used.,CONFLICT
+TOM_57,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_57,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_57,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_57,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_57,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_57,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_57,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_57,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_57,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_57,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_57,WEARABLE_1_COLOUR_ALT,<CONFIRM_IN_UI>,PENDING,Alternate wearable colour. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_58,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_58,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_58,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_58,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_58,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_58,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_58,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_58,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_58,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_58,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_58,WEARABLE_1_CASE_SIZE_ALT,<CONFIRM_IN_UI>,PENDING,Alternate wearable case size. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_59,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_59,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_59,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_59,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_59,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_59,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_59,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_59,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_59,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_59,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_59,WEARABLE_1_BAND_ALT,<CONFIRM_IN_UI>,PENDING,Alternate wearable band. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_60,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_60,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_60,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_60,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_60,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_60,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_60,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_60,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_60,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_60,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_60,WEARABLE_1_BAND_SIZE_ALT,<CONFIRM_IN_UI>,PENDING,Alternate wearable band size. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_61,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_61,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_61,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_61,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_61,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_61,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_61,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_61,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_61,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_61,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_61,SKU_LOW_STOCK,<STUB_OR_DATA_TEAM>,PENDING,Device card that returns Low Stock from RTSA. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_62,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_62,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_62,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_62,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_62,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_62,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_62,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_62,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_62,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_62,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_62,SKU_BACKORDER,<STUB_OR_DATA_TEAM>,PENDING,Device card that returns Back Order from RTSA. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_63,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_63,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_63,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_63,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_63,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_63,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_63,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_63,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_63,DELIVERY_POSTCODE,"Sydney, 2000",TOKENS_CSV,Check delivery estimate suburb/postcode. Registry SIT_Value. Source: Figma.,READY
+TOM_63,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_63,SKU_NON_ORDERABLE,<STUB_OR_DATA_TEAM>,PENDING,Device card that returns Non-Orderable from RTSA. Registry status 'Unbound'; value not supplied and not guessed. Source: Test data owner.,PENDING
+TOM_64,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_64,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_64,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_64,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_64,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_64,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_64,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_64,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_64,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_65,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_65,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_65,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_65,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_65,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_65,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_65,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_65,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_65,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_65,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_66,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_66,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_66,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_66,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_66,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_66,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_66,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_66,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_66,BRAND_FILTER,Apple,TOKENS_CSV,Primary brand filter option. Registry SIT_Value. Source: Figma.,READY
+TOM_66,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_67,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_67,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_67,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_67,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_67,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_67,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_67,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_67,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_67,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_67,PLAN_2,Large Plan Vodafone Handset MTM Plans Aug 2025,TOKENS_CSV,Second service plan tile name. Registry SIT_Value. Source: Figma (New service 2). Reference workbook value differs: 'Vodafone Postpaid Infinite MTM July 2026'. Registry value used.,CONFLICT
+TOM_68,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_68,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_68,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_68,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_68,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_68,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_68,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_68,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_68,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_68,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_69,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_69,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_69,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_69,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_69,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_69,ACCESSORY_1,PlayStation 5 Pro Console A,TOKENS_CSV,Accessory card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_69,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_69,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_69,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_70,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_70,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_70,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_70,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_70,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_70,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_70,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,ENV_URL,.env:SIEBEL_URL,ENV,Siebel Start URL. Execution agent reads key SIEBEL_URL from .env; never stored in the CSV. Reference workbook binds .env:ENV_URL.,READY
+TOM_71,ENV_USERNAME,.env:SIEBEL_USERNAME,ENV,Assisted UI login user. Execution agent reads key SIEBEL_USERNAME from .env; never stored in the CSV. Reference workbook binds .env:ENV_USERNAME.,READY
+TOM_71,ENV_PASSWORD,.env:SIEBEL_PASSWORD,ENV,Assisted UI login password. Execution agent reads key SIEBEL_PASSWORD from .env; never stored in the CSV. Reference workbook binds .env:ENV_PASSWORD.,READY
+TOM_71,SITEMAP_FILTER,Sales Cal,TOKENS_CSV,Site Map filter text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,CUSTOMER_FIRST_NAME,.env:CUSTOMER_FIRST_NAME,ENV,Customer first name. Execution agent reads key CUSTOMER_FIRST_NAME from .env; never stored in the CSV.,READY
+TOM_71,CUSTOMER_LAST_NAME,.env:CUSTOMER_LAST_NAME,ENV,Customer last name. Execution agent reads key CUSTOMER_LAST_NAME from .env; never stored in the CSV.,READY
+TOM_71,ADDRESS_SEARCH,177 pacific,TOKENS_CSV,Address lookup search text. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,ADDRESS_RESULT_TEXT,first suggestion via keyboard DOWN then ENTER,TOKENS_CSV,Exact text of the address suggestion to click. Registry Default_Value (no SIT_Value). Source: Recorded execution (codegen #ui-id-323).,READY
+TOM_71,PLAN_1,Vodafone Postpaid Infinite,TOKENS_CSV,Primary plan tile name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,DEVICE_1,iPhone 17,TOKENS_CSV,Primary device card name. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,DEVICE_1_STORAGE,256GB,TOKENS_CSV,Primary device storage. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,DEVICE_1_COLOUR,Black,TOKENS_CSV,Primary device colour. Registry SIT_Value. Source: Figma.,READY
+TOM_71,DEVICE_1_TERM,36 months,TOKENS_CSV,Primary device payment term. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,DEVICE_1_ADDON,Vodafone Device Care,TOKENS_CSV,Primary device add-on. Registry SIT_Value. Source: Recorded execution.,READY
+TOM_71,WEARABLE_1,Apple Watch Ultra 3,TOKENS_CSV,Wearable card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_71,ACCESSORY_1,PlayStation 5 Pro Console A,TOKENS_CSV,Accessory card name 1. Registry Default_Value (no SIT_Value). Source: Test data owner.,READY
+TOM_71,CART_UPDATE_BUTTON,<CONFIRM_IN_UI>,PENDING,Label of button that saves wearables/accessories to cart. Registry status 'Unbound - unconfirmed control'; value not supplied and not guessed. Source: Figma/HLD (not yet confirmed).,UNCONFIRMED
